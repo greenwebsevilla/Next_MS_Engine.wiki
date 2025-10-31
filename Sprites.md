@@ -20,4 +20,6 @@ Cuando hayas cambiado algún sprite, por ejemplo el primero, que se usa cuando e
 
 - Pulsamos _OK_, y ahora nos pide el número de sprites que vamos a exportar. Por defecto saldrá 64, que es el total que caben en el PNG. Lo dejamos así y pulsamos _OK_.
 - Ahora, tenemos que seleccionar el archivo que vamos a reemplazar. Buscamos la ruta dentro de la carpeta de nuestro proyecto. Debería estar en _mi_proyecto/data/spr/player.spr_ Lo seleccionamos y nos preguntará si queremos sobreescribir. Le damos a "_Yes_" y luego a "_OK_" (importante este último click en OK). 
-- Ya tenemos el spriteset del player actualizado. Para probarlo y ver nuestros cambios, basta con ir a la carpeta principal del proyecto y ejecutar el fichero _**Launch_Game.bat**_ y se abrirá _CSpect _con nuestro juego..
+- Ya tenemos el spriteset del player actualizado. Para probarlo y ver nuestros cambios, basta con ir a la carpeta principal del proyecto y ejecutar el fichero _**Launch_Game.bat**_ y se abrirá _CSpect_ con nuestro juego.
+
+
