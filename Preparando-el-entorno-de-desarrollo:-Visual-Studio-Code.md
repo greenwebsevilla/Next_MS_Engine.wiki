@@ -4,7 +4,7 @@
 
 2. Ahora, descarga _NextBuild v7_ desde el _GitHub_ de _em00k_: https://github.com/em00k/NextBuild y sigue estos pasos:
 
-* Copia _NextBuild_ a tu disco por ejemplo en C:/NextBuild-master (procura que no haya ninguna carpeta en la ruta cuyo nombre tenga espacios)
+* Copia _NextBuild_ a tu disco por ejemplo en _C:/NextBuild-master_ (procura que no haya ninguna carpeta en la ruta cuyo nombre tenga espacios)
 
 * Descarga el repositorio de _Next_MS_Engine_ y mételo en una carpeta con el nombre de tu proyecto. Por ejemplo "__mi_juego__" 
 
@@ -12,16 +12,16 @@
 
 ![alt](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/carpeta_sources.png)
 
-* Ahora, en **VSC** haz click en _Archivo->Abrir Carpeta y selecciona la carpeta "_mi_juego_" (o la que hayas creado).
+* En _VSC_ haz click en _Archivo->Abrir Carpeta_ y selecciona la carpeta "_mi_juego_" (o la que hayas creado).
 
 * Esperar a que te pida instalar extensiones y aceptar.
 
 ***
 
-3. Ahora selecciona el fichero "game.bas" en _VSC_. 
+3. Por último, selecciona el fichero "_game.bas_" en _VSC_. 
 
-Compila pulsando Ctrl+May+B y espera a que termine. Si no hay fallos, el emulador _CSpect_ debería abrirse y ejecutar el juego demo que viene por defecto en _Next_MS_Engine_.
+Compila pulsando _**Ctrl+May+B**_ y espera a que termine. Si no hay fallos, el emulador _CSpect_ debería abrirse y ejecutar el juego demo que viene por defecto en _Next_MS_Engine_.
 
-**IMPORTANTE**: Siempre que vayas a compilar el programa tienes que tener seleccionado _**game.bas**_ en _VSC_. Si estás en cualquier otro archivo, la compilación dará errores ya que el programa comienza en "game.bas". De igual forma, debes permanecer en ese archivo hasta que CSpect se abra, para que encuentre la ruta hasta el fichero _**game.nex**_ que se generará al compilar en la misma ruta.
+> **IMPORTANTE**: Siempre que vayas a compilar el programa tienes que tener seleccionado _**game.bas**_ en _VSC_. Si estás en cualquier otro archivo, la compilación dará errores ya que el programa comienza en "game.bas". De igual forma, debes permanecer en ese archivo hasta que CSpect se abra, para que encuentre la ruta hasta el fichero _**game.nex**_ que se generará al compilar en la misma ruta.
 
 ***
