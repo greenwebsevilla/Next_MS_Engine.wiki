@@ -1,20 +1,20 @@
-1. Para empezar, deberías tener ya instalado Visual Studio Code (VSC). Si no, vuelve a la página HOME y encontrarás el enlace para dscargarlo.
+1. Para empezar, deberías tener ya instalado _**Visual Studio Code**_ (_VSC_). Si no, vuelve a la página _HOME_ y encontrarás el enlace para dscargarlo.
 
 ***
 
-2. Ahora, descarga _Nextbuild v7_ desde el _GitHub_ de _em00k_: https://github.com/em00k/NextBuild
+2. Ahora, descarga _Nextbuild v7_ desde el _GitHub_ de _em00k_: https://github.com/em00k/NextBuild y sigue estos pasos:
 
-Copia _Nextbuild_ a tu disco por ejemplo en C:/Nextbuild_master (procura que no haya ninguna carpeta en la ruta cuyo nombre tenga espacios)
+* Copia _Nextbuild_ a tu disco por ejemplo en C:/Nextbuild_master (procura que no haya ninguna carpeta en la ruta cuyo nombre tenga espacios)
 
-Descarga el repositorio de _Next_MS_Engine_ y mételo en una carpeta con el nombre de tu proyecto. Por ejemplo "__mi_juego__" 
+* Descarga el repositorio de _Next_MS_Engine_ y mételo en una carpeta con el nombre de tu proyecto. Por ejemplo "__mi_juego__" 
 
-Copia o mueve esa carpeta dentro de la carpeta "_**Sources**_" de Nextbuild:
+* Copia o mueve esa carpeta dentro de la carpeta "_**Sources**_" de Nextbuild:
 
 ![alt](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/carpeta_sources.png)
 
-Ahora, en **VSC** haz click en _Archivo->Abrir Carpeta y selecciona la carpeta "_mi_juego_" (o la que hayas creado).
+* Ahora, en **VSC** haz click en _Archivo->Abrir Carpeta y selecciona la carpeta "_mi_juego_" (o la que hayas creado).
 
-Esperar a que te pida instalar extensiones y aceptar.
+* Esperar a que te pida instalar extensiones y aceptar.
 
 ***
 
