@@ -23,10 +23,10 @@ Todo eso se puede configurar en el motor.
 
 5. Los tiles, para el motor, tienen diferentes comportamientos, de forma que pueden ser:
 
-* bloques traspasables (tipos 0): los personajes (sprites) pasan por delante de ellos sin ningún efecto.
-* bloques dañinos o pinchos (tipos 1): si contactamos con ellos, el player sufre daño.
-* bloques plataforma (tipos 4): son traspasables en todos los sentidos menos desde arriba hacia abajo, de forma que el player se puede "subir" a ellos, de ahí su nombre.
-* bloques sólidos (tipos 8): los personajes no pueden atravesarlos y chocan contra ellos.
+* bloques traspasables (tipo 0): los personajes (sprites) pasan por delante de ellos sin ningún efecto.
+* bloques dañinos o pinchos (tipo 1): si contactamos con ellos, el player sufre daño.
+* bloques plataforma (tipo 4): son traspasables en todos los sentidos menos desde arriba hacia abajo, de forma que el player se puede "subir" a ellos, de ahí su nombre.
+* bloques sólidos (tipo 8): los personajes no pueden atravesarlos y chocan contra ellos.
 
 Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocieran de antes.
 
@@ -48,13 +48,17 @@ y daremos a OK. Entonces se verán los tiles en pantalla con un número sobre es
 
 Nota: si ya has usado ese PNG anteriormente, te detectará que ya hay un binario asociado a ese PNG y te preguntará si quieres usarlo, de forma que no tendrás que asignar los comportamientos desde cero, sino modificar lo que ya habías hecho.
 
+Ahora solo tenemos que ir pinchando los tiles a los que queramos cambiar su comportamiento (por defecto todos son tipo 0, o traspasables) e introducir el valor nuevo: 1,4,8 y pulsar OK.
+
+![enter_new_beh.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/enter_new_beh.png)
+
 - **Importar BIN**: si ya tienes un fichero binario con los comportamientos de los tiles o de otro tileset que quieras reutilizar, puedes importarlo con esta opción y aparecerán los numeritos encima de los tiles correspondientes.
 
 - **Guardar BIN**: con esta opción guardaremos el fichero bin en la siguiente ruta:
 
 _mi_proyecto/data/bin/beh/beh**X**.bin_  siendo X el número del tileset al que se aplican estos comportamientos. 
 
-> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (behX.bin, tiles_X.spr, enemies_X.spr), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
+> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (**behX.bin, tiles_X.spr, enemies_X.spr**), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
 
 
 Si has entendido esta sección bien, vamos a pasar a ver como crear y exportar los mapas.
