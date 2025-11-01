@@ -25,8 +25,10 @@ Cuando hayas cambiado algún sprite, por ejemplo el primero, que se usa cuando e
 # Spriteset de enemigos, objetos y demás.
 
 El proceso para modificar y exportar el PNG con los sprites enemigos es idéntico al del jugador. La única diferencia es que debemos sobre escribir esta vez el fichero _mi_proyecto/data/spr/enemies_0.spr_
+
 Pero aqui está lo bueno:
-Podemos crear más de un spriteset para enemigos siempre que los guardemos y nombremos con ese mismo formato:
+
+**Podemos crear más de un spriteset para enemigos** siempre que los guardemos y nombremos con ese mismo formato:
 
 _enemies_**X**.spr_
 
