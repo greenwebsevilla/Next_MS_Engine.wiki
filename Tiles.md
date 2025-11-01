@@ -34,6 +34,28 @@ Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocie
 
 Para asignar un comportamiento a cada tile, se incluye una herramienta llamada _**Tiles_Behaviour.exe**_ dentro de la carpeta "_\_Mapas_" 
 
+Esta herramienta nos permitirá asignar, de manera visual, el tipo de comportamiento de cada tiles de nuestros tilesets, y luego exportar esa información a un archivo binario que guardaremos.
+
+Si la ejecutamos, se nos abre una pequeña aplicación con solo 3 opciones:
+
+- **Abrir PNG**: para cargar nuestro PNG del tileset. Cuando lo abramos, te pedirá el tamaño de los tiles (16) 
+
+![size](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/tiles_beh_size.png)
+
+y daremos a OK. Entonces se verán los tiles en pantalla con un número sobre escrito encima de cada uno de ellos.
+
+![numeros_beh_sobre_tiles.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/numeros_beh_sobre_tiles.png)
+
+Nota: si ya has usado ese PNG anteriormente, te detectará que ya hay un binario asociado a ese PNG y te preguntará si quieres usarlo, de forma que no tendrás que asignar los comportamientos desde cero, sino modificar lo que ya habías hecho.
+
+- **Importar BIN**: si ya tienes un fichero binario con los comportamientos de los tiles o de otro tileset que quieras reutilizar, puedes importarlo con esta opción y aparecerán los numeritos encima de los tiles correspondientes.
+
+- **Guardar BIN**: con esta opción guardaremos el fichero bin en la siguiente ruta:
+
+_mi_proyecto/data/bin/beh/beh_**X**.bin_  siendo X el número del tileset al que se aplican estos comportamientos. 
+
+> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (beh_X.bin, tiles_X.spr, enemies_X.spr), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
 
 
+Si has entendido esta sección bien, vamos a pasar a ver como crear y exportar los mapas.
 
