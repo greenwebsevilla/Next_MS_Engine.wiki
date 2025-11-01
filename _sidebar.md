@@ -4,7 +4,7 @@
 4. [Preparando el entorno de desarrollo: Aseprite](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Preparando-el-entorno-de-desarrollo:-Aseprite)
 5. [Sprites](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Sprites)
 6. [Tiles](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Tiles)
-7. 
+7. [Enemigos y objetos en el mapa](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Enemigos-y-objetos-en-el-mapa)
 8. 
 9. 
 10. 
