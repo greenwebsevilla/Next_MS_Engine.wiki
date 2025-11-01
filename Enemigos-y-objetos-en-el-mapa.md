@@ -26,7 +26,7 @@ Se nos abrirá esta ventanita con un pequeño formulario que nos pedirá varios 
 
 Expliquemos uno a uno:
 
-- **Enemy type**: aquí pondremos el tipo de enemigo u objeto que queramos crear. El motor viene con 4 tipos de enemigos predefinidos, un tipo para plataformas móviles y un objeto recolectable: 
+**Enemy type**: aquí pondremos el tipo de enemigo u objeto que queramos crear. El motor viene con 4 tipos de enemigos predefinidos, un tipo para plataformas móviles y un objeto recolectable: 
 
 * **Tipo 1. Patrollers**: enemigos que van de un lado a otro, de arriba a abajo o ambas cosas a la vez, dentro de unos límites definidos.
 * **Tipo 2. Fantys** (homenaje al  MK1): son enemigos que "flotan" por el escenario y te persiguen.
@@ -41,18 +41,27 @@ Además, hay un tipo especial **para colocar al player** en la posición inicial
 
 El resto de valores entre 1 y 255 están disponibles para crear nuevos tipos de enemigos, objetos o lo que se te ocurra que pueda usar un sprite.
 
-- **Base Sprite**: es la imagen base de las que se usan para el enemigo. Hay que poner la primera que use, por ejemplo, en el enemigo saltarín se usa la imagen 8 (los tiles y sprites de tiled se cuentan comenzando por el 0 SIEMPRE). 
+***
+
+**Base Sprite**: es la imagen base de las que se usan para el enemigo. Hay que poner la primera que use, por ejemplo, en el enemigo saltarín se usa la imagen 8 (los tiles y sprites de tiled se cuentan comenzando por el 0 SIEMPRE). 
 
 Para mayor comodidad, antes de abrir el _NMSE Enemy Creator_ podemos seleccionar la casilla del sprite base que vayamos a añadir y este campo aparecerá ya relleno y bloqueado. Prúebalo. 
 
 > **NOTA**: A veces para salir del _NMSE Enemy Creator_ tendremos que seleccionar cualquier otro icono de Tiled como la selección de objetos o de tiles para que se desactive el icono de la herramienta.
 
-- Enemy life: la cantidad de energía que tiene el enemigo, es decir, cuantos impactos resiste antes de morir.
+***
 
-- X speed: velocidad en el eje X (horizontal) en píxeles por fotograma. Normalmente va de 1 a 4 como mucho. El valor 0 lo dejaría quieto en este eje.
+**Enemy life**: la cantidad de energía que tiene el enemigo, es decir, cuantos impactos resiste antes de morir.
 
-- Y speed: velocidad en el eje Y (vertical) en píxeles por fotograma. Normalmente va de 1 a 4 como mucho. El valor 0 lo dejaría quieto en este eje.
+***
 
+**X speed**: velocidad en el eje X (horizontal) en píxeles por fotograma. Normalmente va de 1 a 4 como mucho. El valor 0 lo dejaría quieto en este eje.
+
+***
+
+**Y speed**: velocidad en el eje Y (vertical) en píxeles por fotograma. Normalmente va de 1 a 4 como mucho. El valor 0 lo dejaría quieto en este eje.
+
+***
 
 Rellenamos estos campos y pulsamos OK:
 
