@@ -16,6 +16,8 @@ Para poder usar nuestros mapas, tenemos que procesar los ficheros TMX que tendre
  
 > NOTA: si no usas Windows, tienes el fichero Python en la carpeta "utils" con el código fuente de la herramienta.
 
+![tmx_processor.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/tmx_processor.png)
+
 Si abrimos el programa, nos aparecerá una interfaz simple que nos pide 3 rutas:
 
 - La carpeta donde tenemos nuestros mapas (_Mapas/tmx/) 
