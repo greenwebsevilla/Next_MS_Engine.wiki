@@ -16,11 +16,11 @@ Ahora pulsaremos el icono del "_marcianito_" que nos abre el script "_**NMSE Ene
 
 ![alt](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/icon_enemies.png)
 
-Si da algún tipo de error es porque el tileset (conjunto de patrones) no tiene el nombre correcto (sprites) o directamente no existe aún.
+Si da algún tipo de error es porque el tileset (conjunto de patrones) no tiene el nombre correcto (sprites) o sencillamente no existe aún.
 
 ***
 
-Se nos abrirá esta ventanita con un pequeño formulario nos pedirá varios datos acerca del enemigo u objeto que queramos añadir:
+Se nos abrirá esta ventanita con un pequeño formulario que nos pedirá varios datos acerca del enemigo u objeto que queramos añadir:
 
 ![enemy_creator.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/enemy_creator.png)
 
