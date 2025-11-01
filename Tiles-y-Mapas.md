@@ -6,7 +6,9 @@ Los tilesets son el conjunto de tiles (casillas de 16x16) que se usan para crear
 
 A efectos prácticos, son como los spritesets tango a nivel del PNG, como en el formato al que los exportaremos (.spr). O sea, que todo lo que has aprendido en la sección anterior te sirve para ésta.
 
-Entonces, ¿dónde está la diferencia? Veamos algunas:
+![Tileset](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/tileset.png)
+
+Entonces, ¿dónde está la diferencia? Veamos algunos aspectos de los tilesets:
 
 1. A la hora de exportarlos, debemos sobre escribir esta vez el fichero _mi_proyecto/data/spr/tiles_0.spr_
 2. Al igual que en los spritesets de enemigos, podemos crear tantos tilesets como queramos, solo hay que exportarlos con el formato tiles_**X**.spr siendo **X** un número entero.
@@ -15,4 +17,23 @@ Esto te puede servir, por ejemplo, para tener un tileset para cada mapa o bien c
 
 Todo eso se puede configurar en el motor.
 
-3. 
+3. Un tileset puede contener hasta 128 tiles (se numeran del 0 al 127), a diferencia de los spritesets, que tenían 64 imágenes.
+
+4. Los tiles pueden animarse, para tener fondos con cierto movimiento que le de más "vidilla". Los tiles que se vayan a animar van al final del tileset. Observa como los "fotogramas" que componen la animación del agua de las cascadas están puestos del tile 124 al 127. En el motor se puede configurar cuantos fotogramas componen las animaciones de tiles y cada cuantos _frames_ cambia el dibujo.
+
+5. Los tiles, para el motor, tienen diferentes comportamientos, de forma que pueden ser:
+
+* bloques traspasables (tipos 0): los personajes (sprites) pasan por delante de ellos sin ningún efecto.
+* bloques dañinos o pinchos (tipos 1): si contactamos con ellos, el player sufre daño.
+* bloques plataforma (tipos 4): son traspasables en todos los sentidos menos desde arriba hacia abajo, de forma que el player se puede "subir" a ellos, de ahí su nombre.
+* bloques sólidos (tipos 8): los personajes no pueden atravesarlos y chocan contra ellos.
+
+Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocieran de antes.
+
+# Asignar comportamiento a los tiles (beh)
+
+Para asignar un comportamiento a cada tile, se incluye una herramienta llamada _**Tiles_Behaviour.exe**_ dentro de la carpeta "\_Mapas" 
+
+
+
+
