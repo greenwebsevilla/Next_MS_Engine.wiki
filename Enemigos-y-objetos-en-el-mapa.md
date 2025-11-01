@@ -28,12 +28,12 @@ Expliquemos uno a uno:
 
 - **Enemy type**: aquí pondremos el tipo de enemigo u objeto que queramos crear. El motor viene con 4 tipos de enemigos predefinidos, un tipo para plataformas móviles y un objeto recolectable: 
 
-1. **Patrollers**: enemigos que van de un lado a otro, de arriba a abajo o ambas cosas a la vez, dentro de unos límites definidos.
-2. **Fantys** (homenaje al  MK1): son enemigos que "flotan" por el escenario y te persiguen.
-3. **Saltarines**: enemigos que saltan y se desplazan de un lado a otro dentro de los límites definidos.
-4. **Oscilantes**: enemigos que van de un lado a otro dentro de los límites definidos pero que además tienen un movimiento oscilante vertical. 
-49. **Objeto recolectable**: permanecen quietos y se pueden recoger si los tocamos.
-50. **Plataformas móviles**: sobre las que se puede subir el player, se mueven igual que los patrollers (tipos 1).
+* **Tipo 1. Patrollers**: enemigos que van de un lado a otro, de arriba a abajo o ambas cosas a la vez, dentro de unos límites definidos.
+* **Tipo 2. Fantys** (homenaje al  MK1): son enemigos que "flotan" por el escenario y te persiguen.
+* **Tipo 3. Saltarines**: enemigos que saltan y se desplazan de un lado a otro dentro de los límites definidos.
+* **Tipo 4. Oscilantes**: enemigos que van de un lado a otro dentro de los límites definidos pero que además tienen un movimiento oscilante vertical. 
+* **Tipo 49. Objeto recolectable**: permanecen quietos y se pueden recoger si los tocamos.
+* **Tipo 50. Plataformas móviles**: sobre las que se puede subir el player, se mueven igual que los patrollers (tipos 1).
 
 En la demo que trae el motor por defecto se pueden apreciar todos los tipos de enemigos, plataformas y objetos por defecto.
 
