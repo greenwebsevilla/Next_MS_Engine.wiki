@@ -30,11 +30,13 @@ Pero aqui está lo bueno:
 
 **Podemos crear más de un spriteset para enemigos** siempre que los guardemos y nombremos con ese mismo formato:
 
-_enemies_**X**.spr_
+enemies_**X**.spr
 
-donde **X** será un número entero que indique que número de spriteset "enemigo" es. Por defecto, el motor viene configurado para usar siempre el spriteset 0, es decir, el fichero _enemies_0.spr_, pero podremos decidir que spriteset de enemigos usar en cada mapa o nivel del juego.
+donde **X** será un número entero que indique que número de spriteset "enemigo" es. 
 
-Resumiendo: puedes tener infinidad de enemigos diferentes (al menos estéticamente).
+Por defecto, el motor viene configurado para usar siempre el spriteset **0**, es decir, el fichero **enemies_0.spr**, pero podremos decidir que spriteset de enemigos usar en cada mapa o nivel del juego.
+
+**Resumiendo**: puedes tener infinidad de enemigos diferentes (al menos estéticamente).
 
 ¡Haz la misma prueba!, modifica algún enemigo y exporta el spriteset al formato _.spr_ y comprueba que se ven los cambios en tu juego.
 
