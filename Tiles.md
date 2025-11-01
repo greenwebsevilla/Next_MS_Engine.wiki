@@ -52,9 +52,9 @@ Nota: si ya has usado ese PNG anteriormente, te detectará que ya hay un binario
 
 - **Guardar BIN**: con esta opción guardaremos el fichero bin en la siguiente ruta:
 
-_mi_proyecto/data/bin/beh/beh_**X**.bin_  siendo X el número del tileset al que se aplican estos comportamientos. 
+_mi_proyecto/data/bin/beh/beh**X**.bin_  siendo X el número del tileset al que se aplican estos comportamientos. 
 
-> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (beh_X.bin, tiles_X.spr, enemies_X.spr), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
+> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (behX.bin, tiles_X.spr, enemies_X.spr), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
 
 
 Si has entendido esta sección bien, vamos a pasar a ver como crear y exportar los mapas.
