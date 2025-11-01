@@ -32,7 +32,7 @@ Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocie
 
 # Asignar comportamiento a los tiles (beh)
 
-Para asignar un comportamiento a cada tile, se incluye una herramienta llamada _**Tiles_Behaviour.exe**_ dentro de la carpeta "\_Mapas" 
+Para asignar un comportamiento a cada tile, se incluye una herramienta llamada _**Tiles_Behaviour.exe**_ dentro de la carpeta "_\_Mapas_" 
 
 
 
