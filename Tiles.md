@@ -34,6 +34,8 @@ Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocie
 
 Para asignar un comportamiento a cada tile, se incluye una herramienta llamada _**Tiles_Behaviour.exe**_ dentro de la carpeta "_\_Mapas_" 
 
+> Nota: si no usas Windows, tienes el fichero Python en la carpeta "utils" con el código fuente de la herramienta.
+
 Esta herramienta nos permitirá asignar, de manera visual, el tipo de comportamiento de cada tiles de nuestros tilesets, y luego exportar esa información a un archivo binario que guardaremos.
 
 Si la ejecutamos, se nos abre una pequeña aplicación con solo 3 opciones:
