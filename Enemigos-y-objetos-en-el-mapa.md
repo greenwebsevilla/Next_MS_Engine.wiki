@@ -69,6 +69,9 @@ Rellenamos estos campos y pulsamos OK:
 Ahora el script nos pedirá 3 puntos que debemos seleccionar en el mapa: punto de Spawn (donde aparece el enemigo), Límite A (izquierdo) y Límite B (derecho).
 Estos límites definen un rectángulo dentro del cual se moverá el sprite siempre que esté definido que respete esos límites. Ya lo veremos en el capítulo donde trataremos el código custom.
 
+![enemy_limits.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/enemy_limits.png)
+
+
 **NOTA**: Para los tipos **50** (objetos recolectables) y **255** (posición del player), solo tenemos que pinchar una vez para posicionarlos en el mapa y una segunda vez para terminar la acción.
 ***
 
