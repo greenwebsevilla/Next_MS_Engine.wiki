@@ -215,8 +215,12 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **OBJECTS_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el número de objetos.
 * **OBJECTS_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el número de objetos.
 
-
 ***
 
+# Music and sound settings.
 
+Esta sección sirve para definir que música o sonido sonará en cada parte del juego que vienen ya hechas: por ejemplo música para el menú, game over, stage clear, etc. o sonidos para disparo, salto, dañar enemigo, etc.
 
+Puedes cambiar estos valores por el número de canción que quieras.
+
+***
