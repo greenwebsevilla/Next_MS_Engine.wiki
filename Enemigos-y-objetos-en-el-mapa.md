@@ -67,12 +67,16 @@ Para mayor comodidad, antes de abrir el _NMSE Enemy Creator_ podemos seleccionar
 Rellenamos estos campos y pulsamos OK:
 
 Ahora el script nos pedirá 3 puntos que debemos seleccionar en el mapa: punto de Spawn (donde aparece el enemigo), Límite A (izquierdo) y Límite B (derecho).
-Estos límites definen un rectángulo dentro del cual se moverá el sprite siempre que esté definido que respete esos límites. Ya lo veremos en el capítulo donde trataremos el código custom.
 
 ![enemy_limits.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/enemy_limits.png)
 
+Tras definir los tres puntos, aparecerá el objeto enemigo asociado a otros dos objetos que definen los límites. Y si es el primero que añadimos, se habrán creado dos capas de objetos en Tiled automáticamente.
+Estos **límites A y B** definen un **rectángulo** dentro del cual se moverá el sprite siempre que esté indicado en el código que respete esos límites. Ya lo veremos en el capítulo donde trataremos el código custom.
 
 **NOTA**: Para los tipos **50** (objetos recolectables) y **255** (posición del player), solo tenemos que pinchar una vez para posicionarlos en el mapa y una segunda vez para terminar la acción.
 ***
 
+# Exportar los enemigos al juego
+
+Esta parte es super fácil. Para incorporar o actualizar los enemigos, objetos u otros sprites que hayamos creado, solamente hay que repetir el procesado de los mapas. Es decir, pulsar el botón "**_Procesar mapas TMX_**" en la herramienta "_**Procesador de TMX**_". Por esto, te recomiendo que la dejes abierta cuando estés editando mapas o enemigos porque vas a necesitar procesar el mapa si quieres ver los cambios reflejados en el juego.
 
