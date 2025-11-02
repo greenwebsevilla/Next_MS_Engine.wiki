@@ -60,3 +60,12 @@ Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 
 
 # Levels configuration
 
+> RECUERDA: Para el motor, cada mapa es un nivel, por lo que aquí level = mapa.
+
+* **FIRST_LEVEL**: define en que número de mapa comienza el juego.
+* **MAX_LEVELS**: define el número total de mapas que tendrá el juego. Esto es importante en el caso de juegos que avanzan nivel a nivel y terminan cuando has superado todos. El motor entonces entenderá que has terminado el juego y mostrará la pantalla con el final del juego. Si no es tu caso, puedes controlar cuando acaba mediante código, pero tienes que indicar el número de mapas totales.
+* **LEVELS_TILESETS**: aquí definiremos que tileset usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
+* **LEVELS_ENEMIES**: aquí definiremos que spriteset de enemigos usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
+* **LEVELS_MUSICS**: aquí definiremos que número de música usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
+* **MAX_ENEMS**: define al máximo número de sprites aparte del player que podrá contener cada mapa. Sumando enemigos, objetos, plataformas y otros sprites que hayamos podido crear en el mapa.
+
