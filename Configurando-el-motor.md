@@ -58,6 +58,8 @@ Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 
 
 * **EXTRA_LIFE_SCORE**: define cuantos puntos se necesitan obtener para ganar una vida extra (si usas el marcador de puntos, si no, no tiene efecto).
 
+***
+
 # Levels configuration
 
 > RECUERDA: Para el motor, cada mapa es un nivel, por lo que aquí level = mapa.
@@ -69,6 +71,8 @@ Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 
 * **LEVELS_MUSICS**: aquí definiremos que número de música usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
 * **MAX_ENEMS**: define al máximo número de sprites aparte del player que podrá contener cada mapa. Sumando enemigos, objetos, plataformas y otros sprites que hayamos podido crear en el mapa.
 
+***
+
 # Tiles animados.
 
 * **TILANIMS**: si no se comenta, se activarán las animaciones en los tiles de fondo en el juego.
@@ -76,6 +80,8 @@ Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 
 * **MAX_FRAMES_TILANIM**: define el número de fotogramas que usa cada animación de los tiles. Puedes crear varias animaciones para diferentes tiles del mapa, pero cada una debe tener los mismos fotogramas y deben estar en orden en el tileset. 
 * **TILANIM_FREQUENCY**: define cada cuantos frames del juego se dibuja el siguiente fotograma de la animación del tile animado.
 * **LEVELS_FIRST_TILANIM**: define el número del primer tile animado dentro del tileset. Recuerda ponerlos al final del mismo porque el motor considerará "tile animado" a todos los que estén después de este número. Este valor es editable para cada nivel mediante código, ya lo veremos en el capítulo correspondiente.
+
+***
 
 # Timer configuration.
 
@@ -87,6 +93,40 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **TIMER_START**: si no se comenta, el reloj arrancará solo al comienzo del nivel. También podemos controlar el tiempo desde código mediante **TIMER_ON** / **TIMER_OFF**. Lo veremos en el capítulo de código custom.
 * **TIMER_AUTO_RESET**: si no se comenta, el reloj vuelve al valor inicial al llegar a 0.
 
+***
+
 # Player configuration.
 
-**PLAYER_SPRITE_16X32**: si se descomenta, el player usará el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites mayores.
+* **PLAYER_SPRITE_16X32**: si se descomenta, el player usará el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites mayores.
+* **MAX_FRAMES_PLAYER**: define el número de fotogramas máximo que podrá usar el player en cada una de las animaciones (andando, saltando, muriendo, etc).
+* **PLAYER_FLICKERS**: activa el parpadeo de inmunidad cuando el jugador recibe daño.
+* **FLICKERING_TIME**: define el tiempo en frames que el jugador parpadea.
+
+* **INIT_ENERGY**: define la energía inicial que tiene el jugador al comenzar.
+* **INIT_LIVES**: define la energía inicial que tiene el jugador al comenzar.
+
+* **PLAYER_CAN_FIRE**: activa o desactiva el disparo del jugador.
+* **BULLET_SPRITE**: define el numero del sprite que usarán las balas del jugador.
+* **MAX_BULLETS**: define el número de balas que puede haber a la vez en pantalla. No se recomienda aumentarlas mucho.
+
+-- Movimiento vertical
+
+* **PLAYER_GRAVITY**: si no se comenta, se activa la gravedad en el player con la aceleración que indique el número. 16 = 0.25px/frame
+* **PLAYER_MAX_VY_FALLING**: velocidad máxima del player cayendo. 256
+* **PLAYER_JUMPS**: si no se comenta, el jugador podrá saltar pulsando la tecla definida.
+* **JUMP_POWER**: define la velocidad hacia arriba con la que se impulsa el player al saltar. 
+* **DAMAGE_BOUNCE_POWER**: si se define, el jugador sufre un brinco con la velocidad indicada en el valor.
+
+> NOTA: juega con los valores de estos parámetros para personalizar el salto de tu personaje. Quizás no necesites que salte tanto o necesitas que salte aún más, quizás quieres una gravedad más suave y que el player flote más en el aire, o que caiga más rápido... Toquetea los valores y no dejes todo por defecto, para eso están.
+
+* **ENABLE_UPDOWN_MOVE**: si se activa, el jugador podrá desplazarse arriba y abajo además de izquierda y derecha. Si activas esto, seguramente deberías desactivar la gravedad y el salto. O no se... experimenta.
+
+-- Movimiento horizontal
+
+
+
+
+
+
+
+
