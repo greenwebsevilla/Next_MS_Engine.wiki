@@ -22,6 +22,8 @@ Cuando hayas cambiado algún sprite, por ejemplo el primero, que se usa cuando e
 - Ahora, tenemos que seleccionar el archivo que vamos a reemplazar. Buscamos la ruta dentro de la carpeta de nuestro proyecto. Debería estar en _mi_proyecto/data/spr/player.spr_ Lo seleccionamos y nos preguntará si queremos sobreescribir. Le damos a "_Yes_" y luego a "_OK_" (importante este último click en OK). 
 - Ya tenemos el spriteset del player actualizado. Para probarlo y ver nuestros cambios, basta con ir a la carpeta principal del proyecto y ejecutar el fichero _**Launch_Game.bat**_ y se abrirá _CSpect_ con nuestro juego.
 
+***
+
 # Spriteset de enemigos, objetos y demás.
 
 El proceso para modificar y exportar el PNG con los sprites enemigos es idéntico al del jugador. La única diferencia es que debemos sobre escribir esta vez el fichero _mi_proyecto/data/spr/enemies_0.spr_
