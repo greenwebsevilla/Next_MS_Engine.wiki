@@ -97,7 +97,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 # Player configuration.
 
-* **PLAYER_SPRITE_16X32**: si se descomenta, el player usará el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites mayores.
+* **PLAYER_SPRITE_16X32**: si se descomenta, el player usará el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites de mayor tamaño).
 * **MAX_FRAMES_PLAYER**: define el número de fotogramas máximo que podrá usar el player en cada una de las animaciones (andando, saltando, muriendo, etc).
 * **PLAYER_FLICKERS**: activa el parpadeo de inmunidad cuando el jugador recibe daño.
 * **FLICKERING_TIME**: define el tiempo en frames que el jugador parpadea.
@@ -105,11 +105,13 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **INIT_ENERGY**: define la energía inicial que tiene el jugador al comenzar.
 * **INIT_LIVES**: define la energía inicial que tiene el jugador al comenzar.
 
+-- **Disparo**
+
 * **PLAYER_CAN_FIRE**: activa o desactiva el disparo del jugador.
 * **BULLET_SPRITE**: define el numero del sprite que usarán las balas del jugador.
 * **MAX_BULLETS**: define el número de balas que puede haber a la vez en pantalla. No se recomienda aumentarlas mucho.
 
--- Movimiento vertical
+-- **Movimiento vertical**
 
 * **PLAYER_GRAVITY**: si no se comenta, se activa la gravedad en el player con la aceleración que indique el número. 16 = 0.25px/frame
 * **PLAYER_MAX_VY_FALLING**: velocidad máxima del player cayendo. 256
@@ -121,12 +123,34 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 * **ENABLE_UPDOWN_MOVE**: si se activa, el jugador podrá desplazarse arriba y abajo además de izquierda y derecha. Si activas esto, seguramente deberías desactivar la gravedad y el salto. O no se... experimenta.
 
--- Movimiento horizontal
+-- **Movimiento horizontal**
 
+* **PLAYER_MAX_VX**: define la velocidad máxima a la que puede desplazarse el player en horizontal. 
+* **INERTIA**: activa el efecto de inercia por el cual el personaje no frena en seco al dejar de pulsar una dirección ni tampoco se mueve a la velocidad máxima en cuanto empieza a andar, si no que tiene una aceleración progresiva.
+* **PLAYER_AX**: define la aceleración del player al moverse, si está activa la inercia.
+* **PLAYER_RX**: define el rozamiento (frenada) del player al detenerse, si está activa la inercia.
 
+> **IMPORTANTE**: si tienes activado **ENABLE_UPDOWN_MOVE**  estos parámetros también se aplican al movimiento en el eje vertical.
 
+-- **Caja de colisiones**
 
+  -- **Colision con tiles del escenario**
 
+* **BOUNDING_BOX_LEFT_OFFSET**: define cuantos píxeles más o menos queremos que crezca la caja de colisiones del player respecto al borde izquierdo del sprite de 16x16. Un valor negativo reducirá la caja por ese lado, uno positivo la agrandará.
+* **BOUNDING_BOX_RIGHT_OFFSET**: define cuantos píxeles más o menos queremos que crezca la caja de colisiones del player respecto al borde derecho del sprite de 16x16. Un valor negativo reducirá la caja por ese lado, uno positivo la agrandará.
+* **BOUNDING_BOX_UP_OFFSET**: define cuantos píxeles más o menos queremos que crezca la caja de colisiones del player respecto al borde superior del sprite de 16x16. Un valor negativo reducirá la caja por ese lado, uno positivo la agrandará.
+* **BOUNDING_BOX_DOWN_OFFSET**: define cuantos píxeles más o menos queremos que crezca la caja de colisiones del player respecto al borde inferior del sprite de 16x16. Un valor negativo reducirá la caja por ese lado, uno positivo la agrandará.
 
+  -- **Colision con enemigos y disparos enemigos**
 
+* **SMALL_COLLISION_ENEM**: si se activa, la colisión del **player con los enemigos** será más permisiva y no detectará una colisión al pixel.
+* **SMALL_COLLISION_SHOTS**: si se activa, la colisión del **player con los proyectiles** de los enemigos será más permisiva y no detectará una colisión al pixel.
 
+# Configuración de Enemigos, Plataformas y Objetos
+
+* **ENEMY_SPRITES_16X32**: si se descomenta, los enemigos (u otros sprites creados) usarán el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites de mayor tamaño).
+* **MAX_SPRITES_ON_SCREEN**: define el número máximo de sprites en pantalla además del player. 
+
+> **ATENCIÓN**: no confundir con el número máximo de sprites del mapa, este número solo afecta a cuántos podrán aparecer a la vez en el área visible del juego.
+
+**MAX_FRAMES_ENEMIES**:
