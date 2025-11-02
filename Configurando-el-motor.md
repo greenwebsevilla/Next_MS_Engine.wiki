@@ -16,5 +16,39 @@ Básicamente, el fichero es una lista de #defines (MACROS) los cuales pueden ind
 
 > NOTA: Los valores de aceleración y velocidades en los parámetros del player están en una escala 6 bits desplazados a la izquierda (<<6), por tanto su valor real en la escala de píxeles en pantalla es 64 veces menor. Por ejemplo, esos 16 de gravedad equivalen a que el player sufre una aceleración de caída de 16/64 píxeles por frame. O sea, 0.25 px/frame.
 
+
+Vamos a explicar cada uno de las macros por secciones:
+
 ***
+
+# General configuration
+
+* **ENABLE_SOUND**: Si lo comentamos, el juego apagará todos los sonidos.
+* **FIX_MUSIC_60HZ**: Hace que la música suena a la misma velocidad tanto en 50hz como en 60hz. Para esto hay que modificar un poco el fichero _**Nextlib.bas**_ que trae _Nextbuild_ dentro de la carpeta "_scripts_". Habría que añadir este código justo antes de la línea que dice "**#ifndef NOAYFX**", aproximadamente en la línea 3219:
+
+> #ifdef FIX_MUSIC_60HZ
+> 	asm 
+> 		ld a, [_VarFrec]
+> 		cp 50
+> 		jr z, Playdo
+
+> 		ld a, [_contador_frecuencia60]
+> 		dec a 
+> 		ld [_contador_frecuencia60],A
+> 		jr nz, Playdo
+> 		ld a,6
+> 		ld [_contador_frecuencia60],A
+> 		jr skipmusicplayer
+> 		Playdo:
+> 	end asm
+> #endif 
+
+* **DEBUGGING**: permite cambiar de nivel pulsando las teclas Z/X para ir un nivel atrás o adelante respectivamente.
+* **CUSTOM_PALETTE**: activa el uso de paletas de colores personalizadas en lugar de la paleta por defecto. Para ello, hay que nombrar los ficheros de las nuevas paletas como _sprites.pal_ y _tiles.pal_ y guardarlos en  _/data/pal/_
+* **SPRITES_TRANSPARENT_COLOR**: define el color transparente de los spritesets. 
+* **GLOBAL_TRANSPARENT_COLOR**: define el color transparente del resto de capas de video (layer2, ULA...).
+*  **REDEFINE_TEXT_X** y **REDEFINE_TEXT_Y**: definen las coordenadas donde se imprimirán los textos cuando redefinimos las teclas en el menú. Así lo podrás ajustar mejor al diseño de tu pantalla de menú.
+* Camera setting: **CAM_RIGHT_LIMIT**, **CAM_LEFT_LIMIT**, **CAM_DOWN_LIMIT **y **CAM_UP_LIMIT** definen el rectángulo dentro del cual la cámara (scroll) no sigue al player, solo lo seguirá una vez salga de él. Estos valores son respecto al origen de coordenadas de la pantalla (320x256). 
+Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 152, para que el player esté centrado justo el centro de la pantalla cuando el scroll avance.
+> NOTA: por ahora las macros de los límites verticales no tienen efecto.
 
