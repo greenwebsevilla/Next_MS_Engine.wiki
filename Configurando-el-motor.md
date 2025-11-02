@@ -26,21 +26,23 @@ Vamos a explicar cada uno de las macros por secciones:
 * **ENABLE_SOUND**: Si lo comentamos, el juego apagará todos los sonidos.
 * **FIX_MUSIC_60HZ**: Hace que la música suena a la misma velocidad tanto en 50hz como en 60hz. Para esto hay que modificar un poco el fichero _**Nextlib.bas**_ que trae _Nextbuild_ dentro de la carpeta "_scripts_". Habría que añadir este código justo antes de la línea que dice "**#ifndef NOAYFX**", aproximadamente en la línea 3219:
 
-> #ifdef FIX_MUSIC_60HZ
-> 	asm 
-> 		ld a, [_VarFrec]
-> 		cp 50
-> 		jr z, Playdo
-> 		ld a, [_contador_frecuencia60]
-> 		dec a 
-> 		ld [_contador_frecuencia60],A
-> 		jr nz, Playdo
-> 		ld a,6
-> 		ld [_contador_frecuencia60],A
-> 		jr skipmusicplayer
-> 		Playdo:
-> 	end asm
-> #endif 
+```
+#ifdef FIX_MUSIC_60HZ
+	asm 
+		ld a, [_VarFrec]
+		cp 50
+		jr z, Playdo
+		ld a, [_contador_frecuencia60]
+		dec a 
+		ld [_contador_frecuencia60],A
+		jr nz, Playdo
+		ld a,6
+		ld [_contador_frecuencia60],A
+		jr skipmusicplayer
+		Playdo:
+	end asm
+#endif 
+```
 
 * **DEBUGGING**: permite cambiar de nivel pulsando las teclas Z/X para ir un nivel atrás o adelante respectivamente.
 * **CUSTOM_PALETTE**: activa el uso de paletas de colores personalizadas en lugar de la paleta por defecto. Para ello, hay que nombrar los ficheros de las nuevas paletas como _sprites.pal_ y _tiles.pal_ y guardarlos en  _/data/pal/_
