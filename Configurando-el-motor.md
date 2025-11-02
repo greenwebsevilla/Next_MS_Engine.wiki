@@ -69,3 +69,24 @@ Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 
 * **LEVELS_MUSICS**: aquí definiremos que número de música usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
 * **MAX_ENEMS**: define al máximo número de sprites aparte del player que podrá contener cada mapa. Sumando enemigos, objetos, plataformas y otros sprites que hayamos podido crear en el mapa.
 
+# Tiles animados.
+
+* **TILANIMS**: si no se comenta, se activarán las animaciones en los tiles de fondo en el juego.
+* **MAX_TILANIMS**: define el número máximo de tiles que tienen animación en un mismo mapa. No se recomienda poner un número muy alto, porque podría ralentizar el juego. Con 30 creo que es más que suficiente.
+* **MAX_FRAMES_TILANIM**: define el número de fotogramas que usa cada animación de los tiles. Puedes crear varias animaciones para diferentes tiles del mapa, pero cada una debe tener los mismos fotogramas y deben estar en orden en el tileset. 
+* **TILANIM_FREQUENCY**: define cada cuantos frames del juego se dibuja el siguiente fotograma de la animación del tile animado.
+* **LEVELS_FIRST_TILANIM**: define el número del primer tile animado dentro del tileset. Recuerda ponerlos al final del mismo porque el motor considerará "tile animado" a todos los que estén después de este número. Este valor es editable para cada nivel mediante código, ya lo veremos en el capítulo correspondiente.
+
+# Timer configuration.
+
+Esta sección viene directa del motor MK1. Un saludo Nathan!
+
+* **TIMER_ENABLE**: activa el contador de temporizador en el juego, si quieres que haya límite de tiempo en él.
+* **TIMER_INITIAL**: define cuantos segundos tiene al comienzo el temporizador.
+* **TIMER_LAPSE**: define cada cuantos frames se resta un segundo. Por defecto 50 es un segundo, pero podríamos alargar este parámetro para que el reloj reste uno cada 2 segundos reales, por ejemplo. 
+* **TIMER_START**: si no se comenta, el reloj arrancará solo al comienzo del nivel. También podemos controlar el tiempo desde código mediante **TIMER_ON** / **TIMER_OFF**. Lo veremos en el capítulo de código custom.
+* **TIMER_AUTO_RESET**: si no se comenta, el reloj vuelve al valor inicial al llegar a 0.
+
+# Player configuration.
+
+**PLAYER_SPRITE_16X32**: si se descomenta, el player usará el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites mayores.
