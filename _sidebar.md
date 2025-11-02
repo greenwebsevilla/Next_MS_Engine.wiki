@@ -6,5 +6,7 @@
 6. [Tiles](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Tiles)
 7. [Mapas](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Mapas)
 8. [Enemigos y objetos en el mapa](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Enemigos-y-objetos-en-el-mapa)
-9. 
-10. 
+9. [Música y sonido](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/M%C3%BAsica-y-sonido)
+10. [Configurando el motor](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Configurando-el-motor)
+11.
+12.
