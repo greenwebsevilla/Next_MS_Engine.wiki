@@ -153,14 +153,14 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 > **ATENCIÓN**: no confundir con el número máximo de sprites del mapa (MAX_ENEMS), **MAX_SPRITES_ON_SCREEN** solo indica cuántos sprites podrán aparecer a la vez en el área visible del juego. Esto se hace para optimizar el rendimiento.
 
-**MAX_FRAMES_ENEMIES**: 
-**DEFAULT_ENEM_FPS**:
-**RESPAWN_ENEMIES**:
-**STOMP_ENEMIES**:
-**ENEMY_DEATH_BOUNCE**:
-**WALLS_STOP_ENEMIES**:
-**ENABLE_PLATFORMS**:
-**ENABLE_OBJECTS**:
-**OBJECTS_GET_SOUND**:
+* **MAX_FRAMES_ENEMIES**: 
+* **DEFAULT_ENEM_FPS**:
+* **RESPAWN_ENEMIES**:
+* **STOMP_ENEMIES**:
+* **ENEMY_DEATH_BOUNCE**:
+* **WALLS_STOP_ENEMIES**:
+* **ENABLE_PLATFORMS**:
+* **ENABLE_OBJECTS**:
+* **OBJECTS_GET_SOUND**:
 
 
