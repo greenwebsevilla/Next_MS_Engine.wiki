@@ -145,6 +145,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 * **SMALL_COLLISION_ENEM**: si se activa, la colisión del **player con los enemigos** será más permisiva y no detectará una colisión al pixel.
 * **SMALL_COLLISION_SHOTS**: si se activa, la colisión del **player con los proyectiles** de los enemigos será más permisiva y no detectará una colisión al pixel.
+* * **STOMP_ENEMIES**: si se activa, el player puede dañar a los enemigos saltando sobre ellos.
 
 # Configuración de Enemigos, Plataformas y Objetos
 
@@ -153,14 +154,67 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 > **ATENCIÓN**: no confundir con el número máximo de sprites del mapa (MAX_ENEMS), **MAX_SPRITES_ON_SCREEN** solo indica cuántos sprites podrán aparecer a la vez en el área visible del juego. Esto se hace para optimizar el rendimiento.
 
-* **MAX_FRAMES_ENEMIES**: 
-* **DEFAULT_ENEM_FPS**:
-* **RESPAWN_ENEMIES**:
-* **STOMP_ENEMIES**:
-* **ENEMY_DEATH_BOUNCE**:
-* **WALLS_STOP_ENEMIES**:
-* **ENABLE_PLATFORMS**:
-* **ENABLE_OBJECTS**:
-* **OBJECTS_GET_SOUND**:
+* **MAX_FRAMES_ENEMIES**: define el número de fotogramas máximo que podrán usar los enemigos en cada una de las animaciones (andando, saltando, muriendo, etc).
+* **DEFAULT_ENEM_FPS**: cada cuantos frames cambias de fotograma las animaciones de los enemigos. 
+* **RESPAWN_ENEMIES**: si está activa, los enemigos se regeneran si la cámara sale y vuelve al punto donde murió el enemigo.
+* **ENEMY_DEATH_BOUNCE**: si se activa, los enemigos dan un pequeño salto al morir.
+* **WALLS_STOP_ENEMIES**: si se activa, las paredes detendrán a los enemigos que tengan definido ese comportamiento.
+* **ENABLE_PLATFORMS**: si se activa, los enemigos tipo 49 serán plataformas móviles.
+* **ENABLE_OBJECTS**: si se activa, los enemigos tipo 50 serán objetos recolectables.
+* **OBJECTS_GET_SOUND**: define el sonido que se reproduce al coger un objeto (tipo 50).
+
+-- Fantys
+
+* **FANTYS**: activa los enemigos Fanty, que te persiguen por toda la pantalla.
+* **FANTYS_MAX_VEL**: define la máxima velocidad a la que se mueven los fanty.
+* **FANTYS_ACELERACION**: define la aceleración de los fanty.
+
+-- Jumpers
+
+* **JUMPERS**: activa los enemigos saltarines.
+* **ENEM_JUMP_POWER**: define la velocidad hacia arriba con la que se impulsan en cada salto los saltarines.
+
+-- Oscillators
+
+* **OSCILLATORS**: activa los enemigos oscilantes.
+
+* **ENEMY_GRAVITY**: define la gravedad para los enemigos saltarines y oscilantes.
+* **ENEMY_MAX_VY**: define la máxima velocidad vertical para los enemigos saltarines y oscilantes.
+
+-- Disparos enemigos
+
+* **ENEMY_BULLETS**: activa los proyectiles enemigos.
+* **MAX_ENEMY_BULLETS**: define el máximo número de proyectiles enemigos en pantalla. No se recomienda aumentarlo mucho.
+* **ENEM_BULLET_ANIM**: define que dos sprites del spriteset enemigo, separados por coma, se usarán para una pequeña animación de los proyectiles. Si no se quiere animar, repite el mismo número.
+
+# Hud configuration
+
+* **HUD_HEIGHT**: define cuantas filas de tiles ocupa el marcador (hud) en altura. 1 tile tiene 16 píxeles de alto, por lo que se puede imprimir en 2 líneas diferentes de caracteres por cada fila que tenga el hud. 
+
+> IMPORTANTE: el total de filas de la pantalla será de 12, por lo que por ahora, mientras no haya scroll vertical, tendrás que ajustar el alto de tus mapas a la altura restante que deje el hud libre para área de juego. Por ejemplo: si tu hud ocupa 2 filas de alto, los mapas deberían ser de 10 como máximo (12 - 2).
+
+* **SHOW_SCORE**: si se activa, muestra la puntuación impresa en el marcador.
+* **SCORE_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá la puntuación.
+* **SCORE_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá la puntuación.
+
+* **SHOW_ENERGYBAR**: si se activa, muestra la barra de energía impresa en el marcador.
+* **ENERGYBAR_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá la barra de energía.
+* **ENERGYBAR_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá la barra de energía.
+
+* **SHOW_LIVES**: si se activa, muestra el número de vidas impreso en el marcador.
+* **LIVES_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el número de vidas.
+* **LIVES_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el número de vidas.
+
+* **SHOW_TIMER**: si se activa, muestra el tiempo restante impreso en el marcador.
+* **TIMER_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el tiempo.
+* **TIMER_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el tiempo.
+
+* **SHOW_OBJECTS**: si se activa, muestra el número de objetos recolectados impreso en el marcador.
+* **OBJECTS_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el número de objetos.
+* **OBJECTS_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el número de objetos.
+
+
+***
+
 
 
