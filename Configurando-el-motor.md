@@ -196,19 +196,21 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **SHOW_SCORE**: si se activa, muestra la **puntuación** impresa en el marcador.
 * **SCORE_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá la puntuación.
 * **SCORE_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá la puntuación.
---
+
+
 * **SHOW_ENERGYBAR**: si se activa, muestra la **barra de energía** impresa en el marcador.
 * **ENERGYBAR_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá la barra de energía.
 * **ENERGYBAR_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá la barra de energía.
---
+
+
 * **SHOW_LIVES**: si se activa, muestra el **número de vidas** impreso en el marcador.
 * **LIVES_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el número de vidas.
 * **LIVES_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el número de vidas.
---
+
 * **SHOW_TIMER**: si se activa, muestra el **tiempo restante** impreso en el marcador.
 * **TIMER_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el tiempo.
 * **TIMER_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el tiempo.
---
+
 * **SHOW_OBJECTS**: si se activa, muestra el **número de objetos recolectados** impreso en el marcador.
 * **OBJECTS_X**: define la coordenada X (en caracteres de 8x8) donde se imprimirá el número de objetos.
 * **OBJECTS_Y**: define la coordenada Y (en caracteres de 8x8) donde se imprimirá el número de objetos.
