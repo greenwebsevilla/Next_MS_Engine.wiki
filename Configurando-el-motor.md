@@ -151,6 +151,6 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **ENEMY_SPRITES_16X32**: si se descomenta, los enemigos (u otros sprites creados) usarán el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites de mayor tamaño).
 * **MAX_SPRITES_ON_SCREEN**: define el número máximo de sprites en pantalla además del player. 
 
-> **ATENCIÓN**: no confundir con el número máximo de sprites del mapa, este número solo afecta a cuántos podrán aparecer a la vez en el área visible del juego.
+> **ATENCIÓN**: no confundir con el número máximo de sprites del mapa (MAX_ENEMS), **MAX_SPRITES_ON_SCREEN** solo indica cuántos sprites podrán aparecer a la vez en el área visible del juego. Esto se hace para optimizar el rendimiento.
 
-**MAX_FRAMES_ENEMIES**:
+**MAX_FRAMES_ENEMIES**: 
