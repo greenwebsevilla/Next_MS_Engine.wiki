@@ -28,3 +28,26 @@ ELSE
         SET_PLAYER_ANIMATION(8, 0,0,0,0)        ' ANIMATION IDLE
 END IF
 ```
+
+De aquí lo más importante es saber que el comando **_SET_PLAYER_ANIMATION_** es el responsable de decirle al motor que animación va a usar el player para cada situación. Estas situaciones se comprueban por una serie de IFs que, y esto es **MUY IMPORTANTE**, deberíamos dejar en ese orden, para que no haya problemas de interpretació del motor, debido al orden en el que "pasan las cosas" internamente.
+
+_SET_PLAYER_ANIMATION_ va seguido de varios parámetros numéricos: 
+
+- El primero de ellos, que por defecto siempre pone 8, es el número de frames que tarda en cambiar de una imagen a la siguiente de la animación, podríamos decir que es la velocidad de animación. 
+
+- El resto de parámetros son la animación en sí, o sea, la secuencia de números que indican que sprites del spriteset del player componen dicha animación y en qué orden. En el ejemplo hay 4 imágenes diferentes para cada animación, esto es porque, como vimos en el capítulo anterior (Configurando el motor), habíamos definido ese número en la macro 
+
+**#define MAX_FRAMES_PLAYER   4**
+
+> **IMPORTANTE**: el motor viene preparado para aceptar un máximo de 8 imágenes por animación del player, por lo que esta macro puede valer como máximo 8.
+
+Si queremos añadir o quitar fotogramas a las animaciones, deberemos cambiar este valor y ajustar el número de parámetros de las mismas en las distintas llamadas a _SET_PLAYER_ANIMATION_.
+
+Como puedes ver, todas las llamadas a _SET_PLAYER_ANIMATION_ contienen el mismo número de fotogramas independientemente de que la animación use 4,2 o 1 imagen. Por ejemplo, la animación de saltar (' ANIMATION JUMPING) usa solamente una imagen, por eso los 4 parámetros de la secuencia de imágenes son 3.
+
+***
+
+# Animaciones de los enemigos (y objetos).
+
+
+
