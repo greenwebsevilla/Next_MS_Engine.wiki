@@ -11,30 +11,30 @@ A efectos prácticos, son como los spritesets tango a nivel del PNG, como en el 
 Entonces, ¿dónde está la diferencia? Veamos algunos aspectos de los tilesets:
 
 1. A la hora de exportarlos, debemos sobre escribir esta vez el fichero _mi_proyecto/data/spr/tiles_0.spr_
-2. Al igual que en los spritesets de enemigos, podemos crear tantos tilesets como queramos, solo hay que exportarlos con el formato tiles_**X**.spr siendo **X** un número entero.
+2. Al igual que en los spritesets de enemigos, podemos crear tantos tilesets como queramos, solo hay que exportarlos con el formato _tiles_**X**_.spr siendo **X** un número entero.
 
 Esto te puede servir, por ejemplo, para tener un tileset para cada mapa o bien compartir uno para varios mapas que formen un "mundo" y crear otros diferentes para cada "mundo" o "zona", eso ya es a tu elección. 
 
 Todo eso se puede configurar en el motor.
 
-3. Un tileset puede contener hasta 128 tiles (se numeran del 0 al 127), a diferencia de los spritesets, que tenían 64 imágenes.
+3. **Un tileset puede contener hasta 128 tiles (se numeran del 0 al 127)**, a diferencia de los spritesets, que tenían 64 imágenes.
 
 4. Los tiles pueden animarse, para tener fondos con cierto movimiento que le de más "vidilla". Los tiles que se vayan a animar van al final del tileset. Observa como los "fotogramas" que componen la animación del agua de las cascadas están puestos del tile 124 al 127. En el motor se puede configurar cuantos fotogramas componen las animaciones de tiles y cada cuantos _frames_ cambia el dibujo.
 
 5. Los tiles, para el motor, tienen diferentes comportamientos, de forma que pueden ser:
 
-* bloques traspasables (tipo 0): los personajes (sprites) pasan por delante de ellos sin ningún efecto.
-* bloques dañinos o pinchos (tipo 1): si contactamos con ellos, el player sufre daño.
-* bloques plataforma (tipo 4): son traspasables en todos los sentidos menos desde arriba hacia abajo, de forma que el player se puede "subir" a ellos, de ahí su nombre.
-* bloques sólidos (tipo 8): los personajes no pueden atravesarlos y chocan contra ellos.
+* **bloques traspasables** (tipo 0): los personajes (sprites) pasan por delante de ellos sin ningún efecto.
+* **bloques dañinos o pinchos** (tipo 1): si contactamos con ellos, el player sufre daño.
+* **bloques plataforma** (tipo 4): son traspasables en todos los sentidos menos desde arriba hacia abajo, de forma que el player se puede "subir" a ellos, de ahí su nombre.
+* **bloques sólidos** (tipo 8): los personajes no pueden atravesarlos y chocan contra ellos.
 
-Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocieran de antes.
+> **NOTA**: Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocieran de antes.
 
 # Asignar comportamiento a los tiles (beh)
 
 Para asignar un comportamiento a cada tile, se incluye una herramienta llamada _**Tiles_Behaviour.exe**_ dentro de la carpeta "_\_Mapas_" 
 
-> Nota: si no usas Windows, tienes el fichero Python en la carpeta "utils" con el código fuente de la herramienta.
+> Nota: si no usas Windows, tienes el fichero _Python_ en la carpeta "_utils_" con el código fuente de la herramienta.
 
 Esta herramienta nos permitirá asignar, de manera visual, el tipo de comportamiento de cada tiles de nuestros tilesets, y luego exportar esa información a un archivo binario que guardaremos.
 
@@ -50,7 +50,7 @@ y daremos a OK. Entonces se verán los tiles en pantalla con un número sobre es
 
 > Nota: si ya has usado ese PNG anteriormente, te detectará que ya hay un binario asociado a ese PNG y te preguntará si quieres usarlo, de forma que no tendrás que asignar los comportamientos desde cero, sino modificar lo que ya habías hecho.
 
-Ahora solo tenemos que ir pinchando los tiles a los que queramos cambiar su comportamiento (por defecto todos son tipo 0, o traspasables) e introducir el valor nuevo: 1,4,8 y pulsar OK.
+Ahora solo tenemos que ir pinchando los tiles a los que queramos cambiar su comportamiento (por defecto todos son tipo 0, o traspasables) e introducir el valor nuevo: 1,4 u 8 y pulsar OK.
 
 ![enter_new_beh.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/enter_new_beh.png)
 
@@ -58,9 +58,9 @@ Ahora solo tenemos que ir pinchando los tiles a los que queramos cambiar su comp
 
 - **Guardar BIN**: con esta opción guardaremos el fichero bin en la siguiente ruta:
 
-_mi_proyecto/data/bin/beh/beh**X**.bin_  siendo X el número del tileset al que se aplican estos comportamientos. 
+_/mi_proyecto/data/bin/beh/beh**X**.bin_  siendo X el número del tileset al que se aplican estos comportamientos. 
 
-> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (**behX.bin, tiles_X.spr, enemies_X.spr**), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
+> **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (**_behX.bin_, _tiles_X.spr_, _enemies_X.spr_**), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
 
 
 Si has entendido esta sección bien, vamos a pasar a ver como crear y exportar los mapas.
