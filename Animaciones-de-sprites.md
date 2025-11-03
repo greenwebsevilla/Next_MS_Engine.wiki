@@ -33,13 +33,13 @@ ELSE
 END IF
 ```
 
-De aquí lo más importante es saber que el comando **_SET_PLAYER_ANIMATION_** es el responsable de decirle al motor que animación va a usar el player para cada situación. Estas situaciones se comprueban por una serie de IFs que, y esto es **MUY IMPORTANTE**, deberíamos dejar en ese orden, para que no haya problemas de interpretació del motor, debido al orden en el que "pasan las cosas" internamente.
+De aquí lo más importante es saber que el comando **_SET_PLAYER_ANIMATION_** es el responsable de decirle al motor que animación va a usar el player para cada situación. Estas situaciones se comprueban por una serie de IFs que, y esto es **MUY IMPORTANTE**, **deberíamos dejar en ese orden**, para que no haya problemas de interpretación del motor, debido al orden en el que "_pasan las cosas_" internamente.
 
 _SET_PLAYER_ANIMATION_ va seguido de varios parámetros numéricos: 
 
-- El primero de ellos, que por defecto siempre pone 8, es el número de frames que tarda en cambiar de una imagen a la siguiente de la animación, podríamos decir que es la velocidad de animación. 
+- El primero de ellos, que por defecto siempre pone 8, es el número de frames que tarda en cambiar de una imagen a la siguiente de la animación, podríamos decir que es la **velocidad de animación**. 
 
-- El resto de parámetros son la animación en sí, o sea, la secuencia de números que indican que sprites del spriteset del player componen dicha animación y en qué orden. En el ejemplo hay 4 imágenes diferentes para cada animación, esto es porque, como vimos en el capítulo anterior (Configurando el motor), habíamos definido ese número en la macro 
+- El resto de parámetros son la animación en sí, o sea, **la secuencia** de números que indican que sprites del spriteset del player componen dicha animación y en qué orden. En el ejemplo hay 4 imágenes diferentes para cada animación, esto es porque, como vimos en el capítulo anterior (_Configurando el motor_), habíamos definido ese número en la macro 
 
 **#define MAX_FRAMES_PLAYER   4**
 
