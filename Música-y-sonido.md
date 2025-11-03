@@ -10,8 +10,10 @@ Los efectos de sonido del juego están en un fichero llamado "**_fx.afb_**" que 
 
 Para editar o crear nuevos sonidos, tenemos dos posibilidades:
 
-- Descargar el programa **AY Sound FX Editor** en https://shiru.untergrund.net/software.shtml y editar el archivo.
-- Arrastrar el fichero dentro de la aplicación web de **Remy Sharp**: https://zx.remysharp.com/audio/  editar el archivo y exportarlo de nuevo pulsando el botón "Download Effects".
+- Descargar el programa **AY Sound FX Editor** en https://shiru.untergrund.net/software.shtml y editar el fichero _fx.afb_.
+- Arrastrar el fichero dentro de la aplicación web de **Remy Sharp**: https://zx.remysharp.com/audio/  editarlo y exportarlo de nuevo pulsando el botón "Download Effects".
 
 Ambas opciones son válidas y generan un nuevo fichero _fx.afb_ que deberemos sobre escribir.
+
+En el siguiente capítulo veremos como asignar músicas y sonidos a cada parte del juego. 
 
