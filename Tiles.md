@@ -48,7 +48,7 @@ y daremos a OK. Entonces se verán los tiles en pantalla con un número sobre es
 
 ![numeros_beh_sobre_tiles.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/numeros_beh_sobre_tiles.png)
 
-Nota: si ya has usado ese PNG anteriormente, te detectará que ya hay un binario asociado a ese PNG y te preguntará si quieres usarlo, de forma que no tendrás que asignar los comportamientos desde cero, sino modificar lo que ya habías hecho.
+> Nota: si ya has usado ese PNG anteriormente, te detectará que ya hay un binario asociado a ese PNG y te preguntará si quieres usarlo, de forma que no tendrás que asignar los comportamientos desde cero, sino modificar lo que ya habías hecho.
 
 Ahora solo tenemos que ir pinchando los tiles a los que queramos cambiar su comportamiento (por defecto todos son tipo 0, o traspasables) e introducir el valor nuevo: 1,4,8 y pulsar OK.
 
