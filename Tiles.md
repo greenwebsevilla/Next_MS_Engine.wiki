@@ -11,7 +11,7 @@ A efectos prácticos, son como los spritesets tango a nivel del PNG, como en el 
 Entonces, ¿dónde está la diferencia? Veamos algunos aspectos de los tilesets:
 
 1. A la hora de exportarlos, debemos sobre escribir esta vez el fichero _mi_proyecto/data/spr/tiles_0.spr_
-2. Al igual que en los spritesets de enemigos, podemos crear tantos tilesets como queramos, solo hay que exportarlos con el formato _tiles_**X**.spr_ siendo **X** un número entero.
+2. Al igual que en los spritesets de enemigos, podemos crear tantos tilesets como queramos, solo hay que exportarlos con el formato _tiles_X.spr_ siendo **X** un número entero.
 
 Esto te puede servir, por ejemplo, para tener un tileset para cada mapa o bien compartir uno para varios mapas que formen un "mundo" y crear otros diferentes para cada "mundo" o "zona", eso ya es a tu elección. 
 
