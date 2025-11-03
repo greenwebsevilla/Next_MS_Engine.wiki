@@ -47,7 +47,17 @@ _SET_PLAYER_ANIMATION_ va seguido de varios parámetros numéricos:
 
 Si queremos añadir o quitar fotogramas a las animaciones, deberemos cambiar este valor y ajustar el número de parámetros de las mismas en las distintas llamadas a _SET_PLAYER_ANIMATION_.
 
-Como puedes ver, todas las llamadas a _SET_PLAYER_ANIMATION_ contienen el mismo número de fotogramas independientemente de que la animación use 4,2 o 1 imagen. Por ejemplo, la animación de saltar (' ANIMATION JUMPING) usa solamente una imagen, por eso los 4 parámetros de la secuencia de imágenes son 3.
+Como puedes ver, todas las llamadas a _SET_PLAYER_ANIMATION_ contienen el mismo número de fotogramas independientemente de que la animación use 4,2 o 1 imagen. 
+
+Por ejemplo, la animación de saltar (' ANIMATION JUMPING) usa solamente una imagen, por eso los 4 parámetros de la secuencia de imágenes son 3. Mientras que las animaciones cuando el player se mueve arriba o abajo (si se activara la macro _ENABLE_UPDOWN_MOVE_), usan solo dos imágenes, así que repite una vez cada imagen y cambia el parámetro de velocidad a 4, el doble de rápido: 
+```
+SET_PLAYER_ANIMATION(4, 3,3,4,4)        ' ANIMATION UP
+```
+Otra opción, con idéntico resultado, sería esta:
+```
+SET_PLAYER_ANIMATION(8, 3,4,3,4)        ' ANIMATION UP
+```
+Es decir, mantener la velocidad en 8 y alternar los fotogramas 3 y 4 durante la secuencia.
 
 ***
 
