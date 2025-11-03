@@ -6,7 +6,7 @@ Dentro de _custom_code_ tenemos 3 carpetas y un fichero. Ya los explicaremos en 
 
 Para definir las animaciones del player, tenemos el fichero **_animations.bas_** dentro de _/player_cc/_, lo abriremos en VSC y debemos ver algo así:
 
-´´´
+```
 IF PLAYER_DYING
         SET_PLAYER_ANIMATION(8, 4,4,4,4)        ' ANIMATION DYING
 ELSE IF PLAYER_JUMPING 
@@ -22,4 +22,4 @@ ELSE IF PLAYER_GOING_DOWN
 ELSE
         SET_PLAYER_ANIMATION(8, 0,0,0,0)        ' ANIMATION IDLE
 END IF
-´´´
+```
