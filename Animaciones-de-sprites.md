@@ -94,7 +94,7 @@ En este caso, la macro que se usa para asignar animaciones es _**ENEMY_ANIMATION
 - El resto de valores serán la secuencia de imágenes de la animación. En este caso pondremos solo los frames que se vayan a usar en la animación. Si, es diferente que en el player, por ahora funciona así.
 
 > Pero OJO, **la secuencia números de imágenes relativos al sprite base de cada enemigo** (el sprite base es el número de sprite que indicamos en Tiled cuando lo añadimos al mapa). Esto es importante, veámoslo con un ejemplo:
-
+>  
 > - Si creo un enemigo en el mapa del tipo 1 con el **sprite base 4**.
 > - y la **animación normal** es ENEMY_ANIMATION(2,8, 0,1)
 > - estaremos creando una animación de **2 imágenes**, que cambia **cada 8 frames**, y va alternando entre los sprites **4 (4+0) y 5(4+1)**. Es decir, 0 dejaría el sprite base y 1 añadiría uno al número base.
