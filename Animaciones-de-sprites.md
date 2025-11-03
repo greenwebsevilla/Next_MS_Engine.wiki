@@ -4,6 +4,10 @@ En _Next_MS_Engine_ hay una serie de ficheros en _**/dev/my/custom_code/**_ que 
 
 Dentro de _custom_code_ tenemos 3 carpetas y un fichero. Ya los explicaremos en detalle en el capítulo de custom code, pero por ahora tienes que saber que los ficheros custom están clasificados en 3 carpetas: enemigos, player y juego, dependiendo de a que parte del motor afecten.
 
+***
+
+# Animaciones del jugador
+
 Para definir las animaciones del player, tenemos el fichero **_animations.bas_** dentro de _/player_cc/_, lo abriremos en VSC y debemos ver algo así:
 
 ```
