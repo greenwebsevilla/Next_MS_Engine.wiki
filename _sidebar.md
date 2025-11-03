@@ -8,5 +8,5 @@
 8. [Enemigos y objetos en el mapa](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Enemigos-y-objetos-en-el-mapa)
 9. [Música y sonido](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/M%C3%BAsica-y-sonido)
 10. [Configurando el motor](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Configurando-el-motor)
-11.
+11. [Animaciones de sprites](https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Animaciones-de-sprites)
 12.
