@@ -28,6 +28,8 @@ Todo eso se puede configurar en el motor.
 * **bloques plataforma** (tipo 4): son traspasables en todos los sentidos menos desde arriba hacia abajo, de forma que el player se puede "subir" a ellos, de ahí su nombre.
 * **bloques sólidos** (tipo 8): los personajes no pueden atravesarlos y chocan contra ellos.
 
+* **bloques escalera** (tipo 2): el jugador puede trepar por ellos.
+
 > **NOTA**: Esta numeración viene heredada del MK1, para comodidad de los que ya lo conocieran de antes.
 
 # Asignar comportamiento a los tiles (beh)
@@ -62,6 +64,15 @@ _/mi_proyecto/data/bin/beh/beh**X**.bin_  siendo X el número del tileset al que
 
 > **IMPORTANTE**: todos estos nombres de ficheros hay que respetarlos (**_behX.bin_, _tiles_X.spr_, _enemies_X.spr_**), porque el motor va a buscarlos por esa nomenclatura y no otra, si cambiamos algún fichero a un nombre que no cumpla esos formatos obtendremos un error de carga cuando el juego necesite cargar alguno de ellos.
 
+### Tiles especiales tipo escalera (tipo 2)
+
+Estos tiles se pueden activar o desactivar si no se van a usar (ver capítulo configurando el motor).
+
+Si quieres usarlos, debes saber que estos tiles son traspasables en principio, y se activan como escaleras cuando el jugador está sobre ellos y pulsa arriba o abajo. 
+
+Para poner una escalera, debemos usar estos tiles tipo 2 pero siempre debería ir un tile tipo 4 (plataformas) en su parte superior, para que el jugador pueda caminar sobre ella sin caer por el hueco.
+
+![escaleras.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/escaleras.png)
 
 Si has entendido esta sección bien, vamos a pasar a ver como crear y exportar los mapas.
 
