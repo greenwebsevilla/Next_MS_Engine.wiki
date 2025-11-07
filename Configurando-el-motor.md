@@ -56,7 +56,6 @@ Vamos a explicar cada uno de las macros por secciones:
 Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 152, para que el player esté centrado justo el centro de la pantalla cuando el scroll avance.
 > NOTA: por ahora las macros de los límites verticales no tienen efecto.
 
-* **EXTRA_LIFE_SCORE**: define cuantos puntos se necesitan obtener para ganar una vida extra (si usas el marcador de puntos, si no, no tiene efecto).
 
 ***
 
@@ -95,6 +94,13 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 ***
 
+# Miscelanea
+
+* **EXTRA_LIFE_SCORE**: define cuantos puntos se necesitan obtener para ganar una vida extra (si usas el marcador de puntos, si no, no tiene efecto).
+* **SPIKES_KILL_VERTICAL_ONLY** Si está activo, los tiles dañinos (pinchos) solo dañan si caemos encima o los golpeamos desde abajo.
+
+***
+
 # Player configuration.
 
 * **PLAYER_SPRITE_16X32**: si se descomenta, el player usará el tamaño de 16x32 píxeles en lugar de 16x16 (lo explicaremos en un capítulo específico para usar sprites de mayor tamaño).
@@ -122,6 +128,9 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 > NOTA: juega con los valores de estos parámetros para personalizar el salto de tu personaje. Quizás no necesites que salte tanto o necesitas que salte aún más, quizás quieres una gravedad más suave y que el player flote más en el aire, o que caiga más rápido... Toquetea los valores y no dejes todo por defecto, para eso están.
 
 * **ENABLE_UPDOWN_MOVE**: si se activa, el jugador podrá desplazarse arriba y abajo además de izquierda y derecha. Si activas esto, seguramente deberías desactivar la gravedad y el salto. O no se... experimenta.
+
+* **ENABLE_LADDERS**: activa los tiles tipo 2 (escaleras).
+* **LADDER_VY**: define la velocidad vertical subiendo o bajando escaleras.
 
 -- **Movimiento horizontal**
 
