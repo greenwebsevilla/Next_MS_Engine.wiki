@@ -49,7 +49,7 @@ Vamos a explicar cada uno de las macros por secciones:
 * **SPRITES_TRANSPARENT_COLOR**: define el color transparente de los spritesets. 
 * **GLOBAL_TRANSPARENT_COLOR**: define el color transparente del resto de capas de video (layer2, ULA...).
 *  **REDEFINE_TEXT_X** y **REDEFINE_TEXT_Y**: definen las coordenadas donde se imprimirán los textos cuando redefinimos las teclas en el menú. Así lo podrás ajustar mejor al diseño de tu pantalla de menú.
-* Camera setting: **CAM_RIGHT_LIMIT**, **CAM_LEFT_LIMIT**, **CAM_DOWN_LIMIT** y **CAM_UP_LIMIT** definen el rectángulo dentro del cual la cámara (scroll) no sigue al player, solo lo seguirá una vez salga de él. Estos valores son respecto al origen de coordenadas de la pantalla (320x256). 
+* Camera setting: **CAM_LEFT_LIMIT**, **CAM_RIGHT_LIMIT**, **CAM_DOWN_LIMIT** y **CAM_UP_LIMIT** definen el rectángulo dentro del cual la cámara (scroll) no sigue al player, solo lo seguirá una vez salga de él. Estos valores son respecto al origen de coordenadas de la pantalla (320x256). 
 
 ![camera_limits.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/camera_limits.png)
 
