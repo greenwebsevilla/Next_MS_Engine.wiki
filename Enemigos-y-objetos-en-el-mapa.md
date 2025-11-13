@@ -71,7 +71,9 @@ Ahora el script nos pedirá 3 puntos que debemos seleccionar en el mapa: punto d
 ![enemy_limits.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/enemy_limits.png)
 
 Tras definir los tres puntos, aparecerá el objeto enemigo asociado a otros dos objetos que definen los límites. Y si es el primero que añadimos, se habrán creado dos capas de objetos en Tiled automáticamente.
-Estos **límites A y B** definen un **rectángulo** dentro del cual se moverá el sprite siempre que esté indicado en el código que respete esos límites. Ya lo veremos en el capítulo donde trataremos el código custom.
+Estos **límites A y B** definen un **rectángulo** dentro del cual se moverá el sprite siempre que esté indicado en el código que respete esos límites, como los enemigos tipo 1,3,4 y las plataformas móviles, que están ya preprogramados (lo veremos mejor en el capítulo donde trataremos el código custom).
+
+**IMPORTANTE**: asegúrate que tanto el punto de Spawn como los límites A y B de un enemigo u objeto, estén en una misma "_planta_" verticalmente del mapa, para que el motor no haga cosas raras. Por eso dijimos que es recomendable tener ajustada la rejilla principal (ver capítulo de Mapas).
 
 **NOTA**: Para los tipos **50** (objetos recolectables) y **255** (posición del player), solo tenemos que pinchar una vez para posicionarlos en el mapa y una segunda vez para terminar la acción.
 ***
