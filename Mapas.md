@@ -4,11 +4,12 @@ Para construir nuestros mapas vamos a usar el programa editor de mapas **Tiled**
 
 - Los tiles (o patrones, como les llama Tiled en Español) deben ser de 16x16 píxeles.
 - Los mapas **no pueden medir más de 256 tiles de ancho**
-- Los mapas **no pueden** (por ahora) **medir más de 12 tiles de alto**, dependiendo de la altura del área de juego que reserves en tu juego (por defecto mide 11 tiles de alto). Más adelante veremos como configurar esto.
-- Los mapas tienes que tener **una sola capa de tiles**, no puede haber más de una porque al procesarlos solo guardaría la última que detecte el procesador de TMX.
-- Los mapas **se deben guardar en la carpeta "_Mapas/tmx/"** con el formato siguiente: level_**X**.tmx siendo **X** el número de mapa, para que lo entienda el motor. El primer mapa que se carga en el juego es el 0. Este número de mapa el motor lo entenderá como un nivel, o sea que si tienes 10 mapas diferentes, el motor los carga como niveles diferentes, con su tileset, su spriteset de enemigos y su música que habremos asociado en la configuración de los niveles. Ya lo veremos en la sección "_Configurando el motor_". 
+- Los mapas **no pueden medir más de 256 tiles de alto**.
+- El total de tiles del mapa (ancho x alto) no puede superar los 4608 tiles, que son los bytes reservados para almacenar el mapa.
+- Los mapas tienen que tener **una sola capa de tiles**, no puede haber más de una porque al procesarlos solo guardaría la última que detecte el procesador de TMX.
+- Los mapas **se deben guardar en la carpeta "_Mapas/tmx/"** con el formato siguiente: level_**X**.tmx siendo **X** el número de mapa, para que lo entienda el motor. El primer mapa que se carga en el juego es el 0. Este número de mapa el motor lo entenderá como un nivel, o sea que si tienes 10 mapas diferentes, el motor los carga como niveles diferentes, con su tileset, su spriteset de enemigos y su música, que habremos asociado en la configuración de los niveles. Ya lo veremos en la sección "_Configurando el motor_". 
 
-> **NOTA**: que el motor considere los mapas como niveles no quiere decir que en tu juego un mismo nivel no pueda usar varios mapas. Podemos enlazar mapas que conformen un nivel, un mundo o lo que quiera que diseñes. Por ejemplo, podemos crear un nivel con 3 mapas, que sean 3 alturas o plantas y que el jugador suba o baje de un mapa a otro en determinados puntos del mapa (como escaleras, ascensores o huecos por los que meterse). 
+> **NOTA**: que el motor considere los mapas como niveles no quiere decir que en tu juego un mismo nivel no pueda usar varios mapas. Podemos enlazar mapas que conformen un nivel, un mundo o lo que quiera que diseñes. Por ejemplo, podemos crear un nivel con 3 mapas, que sean 3 zonas diferentes y que el jugador entre o salga de un mapa a otro en determinados puntos del mapa (como puertas, ascensores o huecos por los que meterse. Puedes enlazar los mapas como quieras). 
 
 # Procesado de los mapas
 
