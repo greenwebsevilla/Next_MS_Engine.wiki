@@ -131,6 +131,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 * **ENABLE_LADDERS**: activa los tiles tipo 2 (escaleras).
 * **LADDER_VY**: define la velocidad vertical subiendo o bajando escaleras.
+* **JUMP_POWER_ON_LADDER**: igual que JUMP_POWER pero cuando el player está en una escalera.
 
 -- **Movimiento horizontal**
 
