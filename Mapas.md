@@ -11,6 +11,10 @@ Para construir nuestros mapas vamos a usar el programa editor de mapas **Tiled**
 
 > **NOTA**: que el motor considere los mapas como niveles no quiere decir que en tu juego un mismo nivel no pueda usar varios mapas. Podemos enlazar mapas que conformen un nivel, un mundo o lo que quiera que diseñes. Por ejemplo, podemos crear un nivel con 3 mapas, que sean 3 zonas diferentes y que el jugador entre o salga de un mapa a otro en determinados puntos del mapa (como puertas, ascensores o huecos por los que meterse. Puedes enlazar los mapas como quieras). 
 
+Por último, como recomendación, activa la rejilla del mapa en Tiled (Ver -> Mostrar rejilla) y el ajuste a la rejilla (Ver -> Ajustando -> Ajustar a la rejilla). También es conveniente definir la rejilla principal en Tiled, de esta forma veremos bien las diferentes alturas del mapa mejor. Pondremos las dimensiones del área de juego en tiles:
+
+![major_grid.png](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/major_grid.png)
+
 # Procesado de los mapas
 
 Para poder usar nuestros mapas, tenemos que procesar los ficheros TMX que tendremos en la carpeta _Mapas/tmx/ para convertirlos en ficheros binarios que el motor leerá. Esto lo conseguiremos con la herramienta _**Procesador_TMX.exe**_ que encontraremos en la carpeta "_Mapas/" 
