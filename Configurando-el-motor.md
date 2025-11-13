@@ -133,6 +133,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **LADDER_VY**: define la velocidad vertical subiendo o bajando escaleras.
 * **JUMP_POWER_ON_LADDER**: igual que JUMP_POWER pero cuando el player está en una escalera.
 * **FALL_OFF_LADDER**: si se activa, el player caerá de la escalera si recibe daño.
+
 -- **Movimiento horizontal**
 
 * **PLAYER_MAX_VX**: define la velocidad máxima a la que puede desplazarse el player en horizontal. 
