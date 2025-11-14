@@ -6,15 +6,15 @@ A continuación veremos una lista de variables a las que podremos acceder desde 
 
 * **MODE256**
 
-_**Comando**_. Cambia el modo gráfico del _Spectrum Next_ a 256x192.
+Comando. Cambia el modo gráfico del _Spectrum Next_ a 256x192.
 
 * **MODE320**
 
-_**Comando**_. Cambia el modo gráfico del _Spectrum Next_ a 320x256.
+Comando. Cambia el modo gráfico del _Spectrum Next_ a 320x256.
 
 * **CROP_ULA**
 
-_**Comando**_. Reduce el área visible de la capa ULA al primer tercio de pantalla (8 filas de caracteres), que es donde se muestra el HUD.
+Comando. Reduce el área visible de la capa ULA al primer tercio de pantalla (8 filas de caracteres), que es donde se muestra el HUD.
 
 * **FULL_ULA**
 
@@ -35,6 +35,12 @@ Comando. Vuelve a mostrar los sprites si previamente se han ocultado.
 * **LEVEL_NUM**
 
 Variable. Contiene el número del nivel actual.
+
+´´´
+IF LEVEL_NUM = 0
+ ...
+END IF
+´´´
 
 * **GOTOMAP (_num_, _x_, _y_)**
 
