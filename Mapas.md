@@ -5,7 +5,7 @@ Para construir nuestros mapas vamos a usar el programa editor de mapas **Tiled**
 - Los tiles (o patrones, como les llama Tiled en Español) deben ser de 16x16 píxeles.
 - Los mapas **no pueden medir más de 256 tiles de ancho**
 - Los mapas **no pueden medir más de 256 tiles de alto**. Verticalmente el mapa se dividirá en "_plantas_", que cambiarán al salir de la pantalla por arriba o por abajo. 
-- El total de tiles del mapa (ancho x alto) **no puede superar los 4608 tiles**, que son los bytes reservados para almacenar el mapa.
+- El total de tiles del mapa (ancho x alto) **no puede superar los 4094 tiles**, que son los bytes reservados para almacenar el mapa.
 - Los mapas tienen que tener **una sola capa de tiles**, no puede haber más de una porque al procesarlos solo guardaría la última que detecte el procesador de TMX.
 - Los mapas **se deben guardar en la carpeta "_Mapas/tmx/"** con el formato siguiente: level_**X**.tmx siendo **X** el número de mapa, para que lo entienda el motor. El primer mapa que se carga en el juego es el 0. Este número de mapa el motor lo entenderá como un nivel, o sea que si tienes 10 mapas diferentes, el motor los carga como niveles diferentes, con su tileset, su spriteset de enemigos y su música, que habremos asociado en la configuración de los niveles. Ya lo veremos en la sección "_Configurando el motor_". 
 
