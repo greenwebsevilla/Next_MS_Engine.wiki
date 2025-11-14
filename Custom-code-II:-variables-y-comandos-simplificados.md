@@ -36,11 +36,11 @@ Comando. Vuelve a mostrar los sprites si previamente se han ocultado.
 
 Variable. Contiene el número del nivel actual.
 
-´´´
+```
 IF LEVEL_NUM = 0
  ...
 END IF
-´´´
+```
 
 * **GOTOMAP (_num_, _x_, _y_)**
 
