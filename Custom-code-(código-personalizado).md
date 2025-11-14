@@ -1,6 +1,6 @@
-El motor _Next_MS_Engine_, al igual que pasa en el MK1 en el que se basa, tiene una serie de ficheros donde podemos escribir nuestro propio código (lo llamaremos _código custom_) para conseguir ampliar las características del juego que el motor ofrece por defecto. 
+El motor _Next_MS_Engine_, al igual que pasa en el framework MK1 en el que se basa, tiene una serie de ficheros donde podemos escribir nuestro propio código (lo llamaremos _código custom_) para conseguir ampliar las características del juego que el motor ofrece por defecto. 
 
-El código debe ser escrito en _ZX Basic_, _Sinclair Basic_ e incluso en ensamblador _Z80_.  Todos estos lenguajes los entiende el compilador. También podemos usar una serie de comandos simplificados que el motor lleva de serie para facilitar la programación de las nuevas rutinas (ver siguiente capítulo).
+El código debe ser escrito en _ZX Basic_, _Sinclair Basic_ e incluso en ensamblador _Z80_.  Todos estos lenguajes los entiende el compilador. También podemos usar una serie de **variables y comandos simplificados** que el motor lleva de serie para facilitar la programación de las nuevas rutinas (ver siguiente capítulo).
 
 Ya hemos comentado en el capítulo anterior que estos ficheros de _código custom_ se encuentran en la carpeta **_/dev/my/_** y a su vez, se clasifican en otras 3 subcarpetas, a excepción del fichero _extra_functions.bas_
 
