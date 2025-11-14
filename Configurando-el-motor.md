@@ -68,7 +68,7 @@ Por defecto, en horizontal tanto el límite izquierdo como el derecho están en 
 * **LEVELS_TILESETS**: aquí definiremos que tileset usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
 * **LEVELS_ENEMIES**: aquí definiremos que spriteset de enemigos usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
 * **LEVELS_MUSICS**: aquí definiremos que número de música usará cada mapa en orden. Cada valor estará separado por una coma, y debería contener tantos valores como mapas tenga el juego. **IMPORTANTE**.
-* **MAX_ENEMS**: define al máximo número de sprites aparte del player que podrá contener cada mapa. Sumando enemigos, objetos, plataformas y otros sprites que hayamos podido crear en el mapa.
+* **MAX_ENEMS**: define al máximo número de sprites (aparte del player) que podrá contener cada mapa. Sumando enemigos, objetos, plataformas y otros sprites que hayamos podido crear en el mapa. Por defecto está en 40, el **máximo podrían ser 42**, pero no se recomienda aumentarlo y si reducirlo si no vas a usar tantos sprites por mapa.
 
 ***
 
