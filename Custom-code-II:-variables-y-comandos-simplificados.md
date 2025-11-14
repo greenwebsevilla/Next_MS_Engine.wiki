@@ -63,26 +63,55 @@ Comando. Reinicia el nivel actual, cargando de nuevo tanto el mapa como los enem
 ## Player
 
 * **PLAYER_X**
+Variable. Guarda el valor de la coordenada X del player en píxeles.
 
 * **PLAYER_Y**
+Variable. Guarda el valor de la coordenada Y del player en píxeles.
 
 * **PLAYER_VX**
+Variable. Guarda el valor de la velocidad del player en el eje X. Si es positivo, se mueve hacia la derecha. Si es negativo, se mueve hacia la izquierda. Si es 0, el player está quieto horizontalmente.
 
 * **PLAYER_VY**
+Variable. Guarda el valor de la velocidad del player en el eje Y. Si es positivo, se mueve hacia abajo. Si es negativo, se mueve hacia arriba. Si es 0, el player está quieto verticalmente.
 
 * **PLAYER_X_IN_TILES**
+Variable. Guarda el valor de la coordenada X del player en tiles.
 
 * **PLAYER_Y_IN_TILES**
+Variable. Guarda el valor de la coordenada Y del player en tiles.
 
 * **PLAYER_ENERGY**
+Variable. Guarda el valor de la energía restante del player.
 
 * **PLAYER_LIVES**
+Variable. Guarda el número de vidas reatantes del player.
 
-* **PLAYER_IN_ZONE**
+* **PLAYER_IN_ZONE (_x1_, _y1_, _x2_, _y2_)**
+Función. Comprueba si el player se encuentra en una zona rectangular del mapa definida por las coordenadas de los tiles superior izquierdo e inferior derecho que definen dicho rectángulo. Devuelve TRUE o FALSE.
+
+```
+IF PLAYER_IN_ZONE(10,7,12,8) 'Si el jugador toca este área del mapa
+   GOTOMAP(1,38,8) 'cargamos el mapa 1 y posicionará al player en el tile x=38, y=8
+END IF
+```
 
 * **PLAYER_TOUCH_TILE_NUM**
+Función. Devuelve el número de tile concreto dentro del tileset sobre el que se encuentra el player. 
+
+```
+IF PLAYER_TOUCH_TILE_NUM = 12 'Si el jugador está sobre un tile número 12, se cumple la condición
+   ...
+END IF
+```
 
 * **PLAYER_TOUCH_TILE_TYPE**
+Función. Devuelve el tipo de tile (comportamiento) sobre el que se encuentra el player. 
+
+```
+IF PLAYER_TOUCH_TILE_TYPE = 5 'Si el jugador está sobre un tile del tipo 5, se cumple la condición
+   ...
+END IF
+```
 
 * **SCORE_ADD**
 
@@ -98,7 +127,7 @@ Comando. Reinicia el nivel actual, cargando de nuevo tanto el mapa como los enem
 
 ## Estados del player
 
-* ** PLAYER_JUMPING**
+* **PLAYER_JUMPING**
 
 * **PLAYER_WALKING**
 * **PLAYER_DYING**
