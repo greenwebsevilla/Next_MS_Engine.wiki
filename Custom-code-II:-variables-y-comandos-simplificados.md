@@ -6,15 +6,15 @@ A continuación veremos una lista de variables a las que podremos acceder desde 
 
 * **MODE256**
 
-Comando. Cambia el modo gráfico del _Spectrum Next_ a 256x192.
+_**Comando**_. Cambia el modo gráfico del _Spectrum Next_ a 256x192.
 
 * **MODE320**
 
-Comando. Cambia el modo gráfico del _Spectrum Next_ a 320x256.
+_**Comando**_. Cambia el modo gráfico del _Spectrum Next_ a 320x256.
 
 * **CROP_ULA**
 
-Comando. Reduce el área visible de la capa ULA al primer tercio de pantalla (8 filas de caracteres), que es donde se muestra el HUD.
+_**Comando**_. Reduce el área visible de la capa ULA al primer tercio de pantalla (8 filas de caracteres), que es donde se muestra el HUD.
 
 * **FULL_ULA**
 
