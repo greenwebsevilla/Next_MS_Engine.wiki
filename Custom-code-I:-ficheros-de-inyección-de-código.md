@@ -38,9 +38,9 @@ Veamos como afectan cada uno de los ficheros:
 * **_before_entering_map.bas_**: este código se ejecuta justo antes de entrar en un mapa, ya sea al comienzo de la partida como al cambiar de niveles o zonas.
 * **_ingame_routines.bas_**: este código se ejecuta una vez por frame y se usa para añadir rutinas extras al motor, por ejemplo para detectar zonas concretas como puertas, imprimir textos, cambiar de música en una situación determinada, etc, etc.
 * **_time_up.bas_**: este código se ejecuta cuando el tiempo del temporizador llega a 0.
-* **_stage_clear.bas_**: este código se ejecuta cuando una nivel es superado. Esto se consigue mediante el comando _**STAGE_CLEAR**_, que veremos en el capítulo siguiente que describe los comandos simplificados que el motor lleva de serie para facilitar la programación de nuevas rutinas.
+* **_stage_clear.bas_**: este código se ejecuta cuando un nivel es superado. Esto se consigue mediante el comando _**STAGE_CLEAR**_, que veremos en el capítulo siguiente que describe los **_comandos simplificados_** que el motor lleva de serie para facilitar la programación de nuevas rutinas.
 * **_hud.bas_**: este código sirve para personalizar el marcador (hud), en el ejemplo que viene por defecto se usa para imprimir los textos del marcador (ENERGY, LIVES, SCORE...).
-* **_game_ending.bas_**: este código se ejecuta cuando el juego llega a su final. Aquí podemos programa un final a tu gusto, ya sea simplemente con una imagen o añadiendo textos como en el ejemplo.
+* **_game_ending.bas_**: este código se ejecuta cuando el juego llega a su final. Aquí podemos programar un final a tu gusto, ya sea simplemente con una imagen o añadiendo textos como en el ejemplo.
 
 
 > IMPORTANTE: esta sección puede ir cambiando conforme evoluciones el motor, por lo que se podrían añadir nuevos ficheros de código custom a medida que se vean nuevas necesidades. Visita de vez en cuando esta wiki para ver las novedades que pudieran incorporarse.
