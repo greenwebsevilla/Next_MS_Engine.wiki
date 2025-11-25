@@ -2,11 +2,11 @@
 
 ***
 
-2. Ahora, descarga _NextBuild v7_ desde el _GitHub_ de _em00k_: https://github.com/em00k/NextBuild y sigue estos pasos:
+2. Ahora, descarga _NextBuild v7_ desde el _GitHub_ de _em00k_ o desde mi fork: https://github.com/greenwebsevilla/NextBuild_for_MS_Engine y sigue estos pasos:
 
 * Copia _NextBuild_ a tu disco por ejemplo en _C:/NextBuild-master_ (procura que no haya ninguna carpeta en la ruta cuyo nombre tenga espacios)
 
-* Descarga el repositorio de _Next_MS_Engine_ y mételo en una carpeta con el nombre de tu proyecto. Por ejemplo "__mi_juego__" 
+* Descarga _Next_MS_Engine_ desde el repositorio (https://github.com/greenwebsevilla/Next_MS_Engine) y mételo en una carpeta con el nombre de tu proyecto. Por ejemplo "__mi_juego__" 
 
 * Copia o mueve esa carpeta dentro de la carpeta "_**Sources**_" de NextBuild:
 
