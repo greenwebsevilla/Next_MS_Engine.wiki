@@ -31,7 +31,7 @@ El origen de este motor es una versión reducida y reprogramada del motor _MK1_ 
 
 Para trabajar necesitaremos descargar lo siguiente:
 
-**- Nextbuild**: contiene las librerías Nextlibs, el compilador _ZX Basic_ de _Boriel_ y el emulador _CSpect_. Descarga la versión 7 aqui: https://github.com/em00k/NextBuild
+**- Nextbuild**: contiene las librerías Nextlibs, el compilador _ZX Basic_ de _Boriel_ y el emulador _CSpect_. Puedes descargar la versión 7 en el repositorio del autor (https://github.com/em00k/NextBuild) o bien descargar el fork que hice con algunas modificaciones en las librerías Nextlib adaptadas al motor: https://github.com/greenwebsevilla/NextBuild_for_MS_Engine -**Te recomiendo esta última opción al ser el entorno de trabajo usado para desarrollar el motor y mis otros juegos**. Si no, siempre puedes descargar el original y actualizar el fichero _**nextlib.bas**_ posteriormente.
 
 **- Visual Studio Code**: será nuestro editor de código y desde el que abriremos nuestro motor para aprovechar todas las ventajas que nos brinda Nextbuild. Descargalo gratis de aqui: https://code.visualstudio.com/download
 
