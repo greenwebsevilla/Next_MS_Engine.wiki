@@ -113,31 +113,60 @@ IF PLAYER_TOUCH_TILE_TYPE = 5 'Si el jugador está sobre un tile del tipo 5, se 
 END IF
 ```
 
-* **SCORE_ADD**
+* **SCORE_ADD (n)**
+Función. Suma n puntos al marcador.
 
 * **REFILL_ENERGY**
+Comando. Rellena la energía del player al máximo.
 
 * **PLAYER_DIE**
+Comando. Hace que el player muera inmediatamente.
 
-* **SET_PLAYER_ANIMATION**
+* **SET_PLAYER_ANIMATION (anim_speed, frame1, [frame2], [frame3], [frame4], [frame5], [frame6], [frame7], [frame8])**
+Función. Define la animación del player. 
+- El primer parámetro, _**anim_speed**_. define la velocidad de la animaciòn, es decir, cada cuántos frames cambia la animación a la siguiente imagen (recuerda que el juego funciona a 50/60 frames por segundo).
+- Los demás parámetros definen la secuencia de imágenes que componen la animación, siendo solo obligatorio el primero (frame1) y el resto hasta completar el número de frames que se haya definido en **MAX_FRAMES_PLAYER**.
 
-* **PLAYER_STATUS**
+Ejemplo: 
+Definimos una animación para andar, con una velocidad de 8 frames, 4 fotogramas en total usando la secuencia 0,1,2,1. 
+```
+IF PLAYER_WALKING
+     SET_PLAYER_ANIMATION(8, 0,1,2,1)
+END IF
+```
 
 * **PLAYER_EXTRA_TOP_BB**
+Variable. Define que altura extra tendrá la caja de colisiones del player. Indicado para cuando usamos sprites de tamaño 16x32 píxeles.
+```
+' Ejemplo: aumentar por encima 8 pixeles la caja de colisión del player (para sprite 16x32)'
+PLAYER_EXTRA_TOP_BB = 8
+```
+
+***
 
 ## Estados del player
+Funciones que devuelven TRUE o FALSE si el player se encuentra en uno de estos estados:
 
-* **PLAYER_JUMPING**
+* **PLAYER_JUMPING**: el jugador está saltando o en el aire.
+* **PLAYER_WALKING**: el jugador está moviéndose horizontalmente (ojo, también si está en el aire).
+* **PLAYER_GOING_LEFT**: el jugador está moviéndose hacia la izquierda.
+* **PLAYER_GOING_RIGHT**: el jugador está moviéndose hacia la derecha.
+* **PLAYER_GOING_UP**: el jugador está moviéndose hacia arriba.
+* **PLAYER_GOING_DOWN**: el jugador está moviéndose hacia abajo.
+* **PLAYER_ON_LADDER**: el jugador está sobre una escalera.
+* **PLAYER_FLICKERING**: el jugador está parpadeando y es inmune.
+* **PLAYER_DYING**: el jugador está muriendo.
 
-* **PLAYER_WALKING**
-* **PLAYER_DYING**
-* **PLAYER_GOING_UP**
-* **PLAYER_GOING_DOWN**
-* **PLAYER_ON_LADDER**
+***
 
 ## Utilidades / Loop
 
 * **TEXT(x,y,color,text)**
+Función. Imprime un texto en la capa ULA en el área del hud o de textos (primer tercio de pantalla).
+Parámetros:
+- x e y son las coordenadas en caracteres de 8x8.
+- color: tinta del texto del 0 al 7
+- text: cadena de texto que queremos imprimir entre comillas. Ejemplo: "HOLA MUNDO".
 * **MUSIC**
 * **SOUND**
 * **STOP_MUSIC**
@@ -183,6 +212,8 @@ Ejecuta
 * **ENEMY_BOUNCE**
 * **MOVE_OSCILLATOR**
 * **ENEMY_EXTRA_TOP_BB**
+
+***
 
 ## Otras variables
 
