@@ -63,30 +63,39 @@ Comando. Reinicia el nivel actual, cargando de nuevo tanto el mapa como los enem
 ## Player
 
 * **PLAYER_X**
+
 Variable. Guarda el valor de la coordenada X del player en píxeles.
 
 * **PLAYER_Y**
+
 Variable. Guarda el valor de la coordenada Y del player en píxeles.
 
 * **PLAYER_VX**
+
 Variable. Guarda el valor de la velocidad del player en el eje X. Si es positivo, se mueve hacia la derecha. Si es negativo, se mueve hacia la izquierda. Si es 0, el player está quieto horizontalmente.
 
 * **PLAYER_VY**
+
 Variable. Guarda el valor de la velocidad del player en el eje Y. Si es positivo, se mueve hacia abajo. Si es negativo, se mueve hacia arriba. Si es 0, el player está quieto verticalmente.
 
 * **PLAYER_X_IN_TILES**
+
 Variable. Guarda el valor de la coordenada X del player en tiles.
 
 * **PLAYER_Y_IN_TILES**
+
 Variable. Guarda el valor de la coordenada Y del player en tiles.
 
 * **PLAYER_ENERGY**
+
 Variable. Guarda el valor de la energía restante del player.
 
 * **PLAYER_LIVES**
+
 Variable. Guarda el número de vidas reatantes del player.
 
 * **PLAYER_IN_ZONE (_x1_, _y1_, _x2_, _y2_)**
+
 Función. Comprueba si el player se encuentra en una zona rectangular del mapa definida por las coordenadas de los tiles superior izquierdo e inferior derecho que definen dicho rectángulo. Devuelve TRUE o FALSE.
 
 ```
@@ -96,6 +105,7 @@ END IF
 ```
 
 * **PLAYER_TOUCH_TILE_NUM**
+
 Función. Devuelve el número de tile concreto dentro del tileset sobre el que se encuentra el player. 
 
 ```
@@ -105,6 +115,7 @@ END IF
 ```
 
 * **PLAYER_TOUCH_TILE_TYPE**
+
 Función. Devuelve el tipo de tile (comportamiento) sobre el que se encuentra el player. 
 
 ```
@@ -114,15 +125,19 @@ END IF
 ```
 
 * **SCORE_ADD (n)**
+
 Función. Suma n puntos al marcador.
 
 * **REFILL_ENERGY**
+
 Comando. Rellena la energía del player al máximo.
 
 * **PLAYER_DIE**
+
 Comando. Hace que el player muera inmediatamente.
 
 * **SET_PLAYER_ANIMATION (anim_speed, frame1, [frame2], [frame3], [frame4], [frame5], [frame6], [frame7], [frame8])**
+
 Función. Define la animación del player. 
 - El primer parámetro, _**anim_speed**_. define la velocidad de la animaciòn, es decir, cada cuántos frames cambia la animación a la siguiente imagen (recuerda que el juego funciona a 50/60 frames por segundo).
 - Los demás parámetros definen la secuencia de imágenes que componen la animación, siendo solo obligatorio el primero (frame1) y el resto hasta completar el número de frames que se haya definido en **MAX_FRAMES_PLAYER**.
@@ -136,6 +151,7 @@ END IF
 ```
 
 * **PLAYER_EXTRA_TOP_BB**
+
 Variable. Define que altura extra tendrá la caja de colisiones del player. Indicado para cuando usamos sprites de tamaño 16x32 píxeles.
 ```
 ' Ejemplo: aumentar por encima 8 pixeles la caja de colisión del player (para sprite 16x32)'
@@ -145,6 +161,7 @@ PLAYER_EXTRA_TOP_BB = 8
 ***
 
 ## Estados del player
+
 Funciones que devuelven TRUE o FALSE si el player se encuentra en uno de estos estados:
 
 * **PLAYER_JUMPING**: el jugador está saltando o en el aire.
@@ -162,63 +179,266 @@ Funciones que devuelven TRUE o FALSE si el player se encuentra en uno de estos e
 ## Utilidades / Loop
 
 * **TEXT(x,y,color,text)**
+
 Función. Imprime un texto en la capa ULA en el área del hud o de textos (primer tercio de pantalla).
 Parámetros:
-- x e y son las coordenadas en caracteres de 8x8.
-- color: tinta del texto del 0 al 7
-- text: cadena de texto que queremos imprimir entre comillas. Ejemplo: "HOLA MUNDO".
+- **x** e **y** son las coordenadas en caracteres de 8x8.
+- **color**: tinta del texto del 0 al 7
+- **text**: cadena de texto que queremos imprimir entre comillas. Ejemplo:
+
+```
+TEXT(10,3,2,"HOLA MUNDO")
+```
+
 * **MUSIC**
-* **SOUND**
+
+Variable. Guarda el número de la canción que está sonando. Si se cambia, sonará la canción que indique su valor.
+
+Por ejemplo, para que suene la música 2 (fichero 2.pt3):
+```
+MUSIC = 2
+```
+
+* **SOUND (n)**
+
+Función. hace que suene el sonido número _n_. 
+
+Por ejemplo, para que suene el sonido 4:
+```
+SOUND(4)
+```
+
 * **STOP_MUSIC**
+
+Comando. Para la música que esté sonando.
+
+* **PLAY_MUSIC**
+
+Comando. Reanuda la música que estaba sonando antes de llamar a _STOP_MUSIC_.
+
 * **RESET_MUSIC**
-* **PAUSA**
-* **PRINT_TILE**
+
+Comando. Reinicia la música que esté sonando en ese momento.
+
+* **PAUSA(n)**
+
+Hace una pausa de n frames. Para pausar un segundo aproximadamente, usaríamos _PAUSA(50)_
+
+* **PRINT_TILE (x, y, num_tile)**
+
+Función. Imprime un tile en el área visible del mapa. Este tile permanecerá cambiado hasta que desaparezca del área visible, luego reaparecerá en su estado original.
+
+Parámetros:
+- **x** e **y** son las coordenadas en tiles dentro del mapa actual. Puedes consultar las coordenadas en el editor de mapas _Tiled_.
+- **num_tile** es el número de tile, dentro del _tileset_, que queremos imprimir.
+
 * **UPDATE_TILE**
+
+Función. Imprime y modifica un tile en del mapa, aunque no se esté viendo en el área de juego en ese momento. Este tile permanecerá cambiado mientras no cambiemos de mapa. Si se recarga el mapa, reaparecerá en su estado original.
+
+Parámetros:
+- **x** e **y** son las coordenadas en tiles dentro del mapa actual. Puedes consultar las coordenadas en el editor de mapas _Tiled_.
+- **num_tile** es el número de tile, dentro del _tileset_, que queremos imprimir.
+
 * **DELETE_HUD**
+
+Comando. Borra todo el primer tercio en la capa ULA.
+
 * **DELETE_TEXT_AREA**
+
+Comando. Borra todo el área de texto en la capa ULA. Este área son las líneas del primer tercio de pantalla que quedan por debajo del hud.
+
 * **PRINT_HUD**
-* **NEW_SPRITE**
-* **TIMER_ON**
-* **TIMER_OFF**
-* **RESTART_TIME**
-* **HALF_LIFE**
 
-Ejecuta 
-
-* **QUARTER_LIFE**
+Comando. Imprime todos los elementos del hud que estén activos: puntos, vidas, energía, tiempo...
 
 ***
 
-## Enemigos
+## Tiempo
+
+* **TIME**
+
+Variable. Contiene el tiempo restante que queda en el contador de tiempo.
+
+* **TIMER_ON**
+
+Comando. Pone en marcha el contador de tiempo.
+
+* **TIMER_OFF**
+
+Comando. Detiene el contador de tiempo.
+
+* **RESTART_TIME**
+
+Comando. Pone el contador de tiempo a su estado inicial, que hemos definido previamente en la macro _TIMER_INITIAL_ dentro de _config.bas_
+
+***
+
+## Enemigos (y objetos)
+
+En cada fotograma de juego se ejecuta un bucle recorriendo todos los enemigos del mapa actual. Dentro de ese bucle, podemos emplear las siguientes órdenes para leer, escribir o alterar algún dato o comportamiento de cualquier enemigo u objeto.
 
 * **ENEMY_TYPE**
+
+Variable. Contiene el tipo de enemigo.
+
 * **ENEMY_STATUS**
+
+Variable. Contiene el estado del enemigo.
+
 * **NO_KILL**
+
+Comando. hace que el enemigo u objeto no mate al jugador. Usar en enems_collisions.bas para hacer que ciertos sprites no sean dañinos.
+
+Por ejemplo, un sprite tipo 10 podría ser un item que recarga la energía del player:
+
+```
+IF ENEMY_TYPE = 10
+        NO_KILL                   'LA COLISION CON ESTE SPRITE NO MATA
+        KILL_SPRITE_NO_RESPAWN    'BORRA EL SPRITE Y DESACTIVA EL RESPAWN
+        REFILL_ENERGY             'RECARGA LA ENERGÍA DEL JUGADOR
+END IF
+```
+
+* **KILL_SPRITE**
+
+Comando. Elimina el enemigo u objeto.
+
 * **KILL_SPRITE_NO_RESPAWN**
-* **ENEMY_ANIMATION**
-* **ENEMY_COUNTER**
-* **ENEMY_VAR1**
-* **ENEMY_VAR2**
-* **ENEMY_VAR3**
-* **ENEMY_VAR4**
-* **ENEMY_VAR5**
-* **ENEMY_SHOOT**
+
+Comando. Elimina el enemigo u objeto y además no reaparecerá aunque hayamos activado _RESPAWN_ENEMIES_ dentro de _config.bas_
+
+* **ENEMY_ANIMATION (num_frames, anim_speed, frame1, [frame2], [frame3], [frame4], [frame5], [frame6], [frame7], [frame8])**
+
+Función. Define la animación del enemigo u objeto. Parámetros:
+
+- **num_frames**: indica el número de fotogramas que tendrá la animación.
+- **anim_speed**: define la velocidad de la animación, es decir, cada cuántos frames cambia la animación a la siguiente imagen (recuerda que el juego funciona a 50/60 frames por segundo).
+- Los demás parámetros definen la secuencia de imágenes que componen la animación, siendo solo obligatorio el primero (frame1) y el resto hasta completar el número de frames que se haya definido en **MAX_FRAMES_ENEMIES**.
+
+Ejemplo: 
+Definimos una animación para el enemigo tipo 3, con 4 fotogramas, con una velocidad de 8 frames, usando la secuencia 0,1,2,3. 
+```
+IF ENEMY_TYPE = 3
+     ENEMY_ANIMATION(4,4, 0,1,2,3)
+END IF
+```
+
+* **ENEMY_SHOOT (vx, vy)**
+
+Función. Crea un disparo que parte del enemigo actual con las velocidades horizontal (vx) y vertical (vy) indicadas.
+
 * **MOVE_ENEMY**
+
+Comando. Mueve al enemigo tanto en horizontal como vertical con las velocidades que hayamos definido en _Tiled_ mediante el creador de enemigos.
+
 * **CHECK_ENEMY_LIMITS**
+
+Comando. Comprueba si el enemigo u objeto está en uno de sus límites, y cambia de sentido si choca con alguno de ellos.
+
 * **CHECK_ENEMY_TILES**
+
+Comando. Comprueba si el enemigo u objeto choca contra algún tile de tipo sólido (8), y cambia de sentido en caso afirmativo.
+
 * **MOVE_FANTY**
+
+Comando. Mueve al enemigo tipo fanty.
+
 * **ENEMY_ADD_GRAVITY**
+
+Comando. Añade gravedad al enemigo u objeto. Esto lo arrastrará hacia abajo. Usar en enemigos JUMPERS (3) y OSCILLATORS (4) o en tu propio tipo si te atreves.
+
 * **ENEMY_IS_TOUCHING_GROUND**
+
+Función. Devuelve TRUE o FALSE según el enemigo u objeto pise un tile tipo sólido (8) o plataforma (4)
+
 * **ENEMY_BOUNCE**
+
+Comando. hace que el enemigo (por ejemplo tipo JUMPER) de un salto.
+
+Ejemplo de uso:
+```
+IF ENEMY_IS_TOUCHING_GROUND 
+  ENEMY_BOUNCE
+END IF
+```
+
 * **MOVE_OSCILLATOR**
+
+Comando. Mueve al enemigo tipo oscilador.
+
 * **ENEMY_EXTRA_TOP_BB**
+
+Variable. Define que altura extra tendrá la caja de colisiones del enemigo u objeto. Indicado para cuando usamos sprites de tamaño 16x32 píxeles.
+
+* **ENEMY_COUNTER**
+
+Variable. Es un contador individual para cada enemigo u objeto. Para usos variados.
+
+* **ENEMY_VAR1**
+
+Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia variable.
+
+* **ENEMY_VAR2**
+
+Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia variable.
+
+* **ENEMY_VAR3**
+
+Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia variable.
+
+* **ENEMY_VAR4**
+
+Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia variable.
+
+* **ENEMY_VAR5**
+
+Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia variable.
 
 ***
 
 ## Otras variables
+* **HALF_LIFE**
 
-* **TIME**
+Variable que cambia entre 0 y 1 cada fotograma. 
+Ejemplo de uso:
+```
+'Solo se mueve cada dos frames'
+IF HALF_LIFE       
+   MOVE_FANTY       
+END IF
+```
+
+* **QUARTER_LIFE**
+
+Variable que cambia entre 0 y 1 cada 2 fotogramas. 
+Ejemplo de uso:
+```
+'Solo se mueve cada 4 frames'
+IF HALF_LIFE       
+   MOVE_FANTY       
+END IF
+```
+
+***
+
+## Resto de variables
 
 * **OBJECTS_NUMBER**
+
+Variable. Guarda el número de objetos recogidos por el jugador.
+
 * **SCORE**
+
+Variable. Guarda la puntuación.
+ 
 * **FIRST_TILANIM**
+
+Variable. Define que número de tile (dentro del tileset) es el primero que estará animado. Usar antes de cargar el mapa en _before_entering_map.bas_
+
+Animar los tiles del mapa 2 a partir del 120:
+```
+IF LEVEL_NUM = 2
+    FIRST_TILANIM = 120
+END IF
+```
