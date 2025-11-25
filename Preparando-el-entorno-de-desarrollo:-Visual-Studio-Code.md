@@ -14,14 +14,14 @@
 
 * En _VSC_ haz click en _Archivo->Abrir Carpeta_ y selecciona la carpeta "_mi_juego_" (o la que hayas creado).
 
-* Esperar a que te pida instalar extensiones y aceptar.
+* **Esperar** a que te pida **instalar extensiones** y aceptar.
 
 ***
 
-3. Por último, selecciona el fichero "_game.bas_" en _VSC_. 
+3. Por último, selecciona el fichero "_**game.bas**_" en _VSC_. 
 
 Compila pulsando _**Ctrl+May+B**_ y espera a que termine. Si no hay fallos, el emulador _CSpect_ debería abrirse y ejecutar el juego demo que viene por defecto en _Next_MS_Engine_.
 
-> **IMPORTANTE**: Siempre que vayas a compilar el programa tienes que tener seleccionado _**game.bas**_ en _VSC_. Si estás en cualquier otro archivo, la compilación dará errores ya que el programa comienza en "game.bas". De igual forma, debes permanecer en ese archivo hasta que CSpect se abra, para que encuentre la ruta hasta el fichero _**game.nex**_ que se generará al compilar en la misma ruta.
+> **IMPORTANTE**: Siempre que vayas a compilar el programa tienes que tener seleccionada la pestaña del fichero _**game.bas**_ en _VSC_. Si estás en cualquier otro archivo, la compilación dará errores ya que el programa comienza en "game.bas". De igual forma, debes permanecer en ese archivo hasta que CSpect se abra, para que encuentre la ruta hasta el fichero _**game.nex**_ que se generará al compilar en la misma ruta.
 
 ***
