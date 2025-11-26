@@ -33,7 +33,7 @@ ELSE
 END IF
 ```
 
-De aquí lo más importante es saber que el comando **_SET_PLAYER_ANIMATION_** es el responsable de decirle al motor que animación va a usar el player para cada situación. Estas situaciones se comprueban por una serie de IFs que, y esto es **MUY IMPORTANTE**, **deberíamos dejar en ese orden**, para que no haya problemas de interpretación del motor, debido al orden en el que "_pasan las cosas_" internamente.
+De aquí lo más importante es saber que el comando **_SET_PLAYER_ANIMATION_** es el responsable de decirle al motor que animación va a usar el player para cada estado. Estas situaciones se comprueban por una serie de IFs que, y esto es **MUY IMPORTANTE**, **deberíamos dejar en ese orden**, para que no haya problemas de interpretación del motor, debido al orden en el que "_pasan las cosas_" internamente. Para ver los diferentes estados que puede tener el player, consultar el capítulo 13 (https://github.com/greenwebsevilla/Next_MS_Engine/wiki/Custom-code-II:-variables-y-comandos-simplificados#estados-del-player)
 
 _SET_PLAYER_ANIMATION_ va seguido de varios parámetros numéricos: 
 
