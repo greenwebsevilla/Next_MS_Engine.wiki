@@ -2,7 +2,7 @@
 
 Al conjunto de sprites en un mismo fichero PNG le llamaremos _spriteset_. En _Next_MS_Engine_ usaremos como mínimo 2 spritesets diferentes: uno para las animaciones del player (sprite que controlaremos) y otro para los enemigos, objetos y otros sprites que añadamos a gusto (si, podemos crear cosas con sprites). 
 
-Cada uno de los spritesets puede contener **hasta 64 imágenes de 16x16 píxeles** cada una (se numeran de 0 a 64). Esas imágenes se usarán para dibujar los sprites en el juego. El _ZX Spectrum Next_ usa sprites de 16x16, así que es el tamaño mínimo que podemos usar. Para usar tamaños mayores, más adelante veremos como hacerlo.
+Cada uno de los spritesets puede contener **hasta 64 imágenes de 16x16 píxeles** cada una (se numeran de 0 a 63). Esas imágenes se usarán para dibujar los sprites en el juego. El _ZX Spectrum Next_ usa sprites de 16x16, así que es el tamaño mínimo que podemos usar. Para usar tamaños mayores, más adelante veremos como hacerlo.
 
 ![player_spriteset](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/player_spriteset.png)
 
