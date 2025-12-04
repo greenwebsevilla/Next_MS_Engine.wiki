@@ -8,4 +8,4 @@ Espero que de aquí salga un proyecto genial y que el catálogo del Next aumente
 
 Un saludo!
 
-**PD**: Si te gusta el proyecto y quieres colaborar, puedes hacer una aportación a través del apartado "**_Sponsor this project_**" que hay en la página principal de este repositorio.
+**PD**: Si te gusta el proyecto y quieres colaborar, puedes hacer una aportación a través del apartado "**_Sponsor this project_**" que hay en la página principal de este repositorio. Y sobre todo, hacerme llegar tus impresiones y dudas si las tienes.
