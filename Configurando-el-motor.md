@@ -109,7 +109,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **FLICKERING_TIME**: define el tiempo en frames que el jugador parpadea.
 
 * **INIT_ENERGY**: define la energía inicial que tiene el jugador al comenzar.
-* **INIT_LIVES**: define la energía inicial que tiene el jugador al comenzar.
+* **INIT_LIVES**: define el número de vidas que tiene el jugador al comenzar.
 
 -- **Disparo**
 
