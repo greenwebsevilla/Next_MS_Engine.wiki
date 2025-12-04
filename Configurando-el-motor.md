@@ -108,8 +108,8 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **PLAYER_FLICKERS**: activa el parpadeo de inmunidad cuando el jugador recibe daño.
 * **FLICKERING_TIME**: define el tiempo en frames que el jugador parpadea.
 
-* **INIT_ENERGY**: define la energía inicial que tiene el jugador al comenzar.
-* **INIT_LIVES**: define el número de vidas que tiene el jugador al comenzar.
+* **INIT_ENERGY**: define los puntos de energía que tiene el jugador al comenzar la partida y cuando recoge una recarga.
+* **INIT_LIVES**: define el número de vidas que tiene el jugador al comenzar la partida.
 
 -- **Disparo**
 
