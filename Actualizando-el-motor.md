@@ -2,7 +2,7 @@ _Next_MS_Engine_ está pensado para poder actualizarse sin perder nada del traba
 
 ## MS_Engine_Updater
 
-Para actualizar el motor, solo debes usar la aplicación MS_Engine_Updater.exe (o .py dentro de /utils/sources/ si no usas Windows).
+Para actualizar el motor, solo debes usar la aplicación _**MS_Engine_Updater.exe**_ (o la versión en Python _MS_Engine_Updater.py_  que hay dentro de /utils/src/ si no estás usando Windows).
 
 ![MS Updater application](https://github.com/greenwebsevilla/Next_MS_Engine/blob/main/utils/resources/updater.png)
 
@@ -12,3 +12,12 @@ En 2 sencillos pasos actualizarás MS Engine en tu juego:
 2. Pulsa el botón "Actualizar motor" y comenzarán a descargarse los ficheros del motor más actuales que hayan en el repositorio de GitHub. Antes de ello, la aplicación creará una copia de seguridad de tus ficheros que se guardarán en una carpeta llamada "backups" que si no existe, se creará automáticamente en el directorio donde esté tu juego. Esto se hace por si detectas un error en la actualización que no te deje compilar, puedas restaurar el motor a su estado anterior y te permita seguir desarrollando el juego hasta que se solucionen esos errores en el repositorio.
 
 Listo, ya tienes el motor actualizado a la última versión.
+
+## Actualizar manualmente
+
+En caso de que no puedas actualizar usando la aplicación anterior, puedes simplemente descargar el repositorio desde GitHub y sustituir solamente los siguientes ficheros:
+
+* game.bas (en la raiz del repositorio)
+* contenido de la carpeta /dev/engine/
+
+
