@@ -286,6 +286,14 @@ Variable. Contiene el tipo de enemigo.
 
 Variable. Contiene el estado del enemigo.
 
+* **ENEMY_VX**
+
+Variable. Contiene el valor de la velocidad en el eje horizontal del enemigo.
+
+* **ENEMY_VY**
+
+Variable. Contiene el valor de la velocidad en el eje vertical del enemigo.
+
 * **NO_KILL**
 
 Comando. hace que el enemigo u objeto no mate al jugador. Usar en enems_collisions.bas para hacer que ciertos sprites no sean dañinos.
