@@ -235,3 +235,16 @@ Esta sección sirve para definir que música o sonido sonará en cada parte del 
 Puedes cambiar estos valores por el número de canción que quieras.
 
 ***
+
+# Control configuration
+
+Aquí podremos asignar que hace cada tecla del control. Puede ser un poco lioso pero lo intentaré explicar:
+
+**#define KEY_TO_LEFT     PRESS_LEFT**
+
+KEY_TO_LEFT es la macro que asigna la tecla para ir a la IZQUIERDA, ya sea la que elijamos a la hora de redefinir o bien la izquierda en la dirección del joystick. Por defecto, mueve a la izquierda el player, por lo que se define como pulsar izquierda (PRESS_LEFT). Así con las cuatro direcciones de movimiento. 
+
+Un caso más claro sería cambiar el salto y asignársela a la pulsación ARRIBA (PRESS_UP) en lugar de saltar pulsando otra tecla, sería de esta manera:
+
+**#define KEY_TO_JUMP     PRESS_UP**
+
