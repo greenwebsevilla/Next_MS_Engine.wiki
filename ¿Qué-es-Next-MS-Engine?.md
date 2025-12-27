@@ -35,7 +35,7 @@ Para trabajar necesitaremos descargar lo siguiente:
 
 **- CSpect**: es un emulador de Spectrum Next que usaremos para ir probando los avances del desarrollo sin tener que copiar los ficheros a hardware real cada vez. Se descargará de la web oficial: https://mdf200.itch.io/cspect
 
-**- Visual Studio Code**: será nuestro editor de código y desde el que abriremos nuestro motor para aprovechar todas las ventajas que nos brinda Nextbuild. Descargalo gratis de aqui: https://code.visualstudio.com/download
+**- Visual Studio Code**: será nuestro editor de código y desde el que abriremos nuestro motor para aprovechar todas las ventajas que nos brinda Nextbuild. Descárgalo gratis de aquí: https://code.visualstudio.com/download
 
 **-Tiled map editor**: lo usaremos para crear nuestros mapas y colocar enemigos, al jugador y objetos en él. Se puede bajar gratuitamente desde: https://www.mapeditor.org/download.html
 
