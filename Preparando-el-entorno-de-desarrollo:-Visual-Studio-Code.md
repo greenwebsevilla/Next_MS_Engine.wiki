@@ -6,6 +6,8 @@
 
 * Copia _NextBuild_ a tu disco por ejemplo en _C:/NextBuild-master_ (procura que no haya ninguna carpeta en la ruta cuyo nombre tenga espacios)
 
+* Descarga CSpect desde su web oficial y copia todo el contenido a la carpeta _NextBuild-master/Emu/CSpect/_. Esta es la web de CSpect: https://mdf200.itch.io/cspect
+
 * Descarga _Next_MS_Engine_ desde el repositorio (https://github.com/greenwebsevilla/Next_MS_Engine) y mételo en una carpeta con el nombre de tu proyecto. Por ejemplo "__mi_juego__" 
 
 * Copia o mueve esa carpeta dentro de la carpeta "_**Sources**_" de NextBuild:
