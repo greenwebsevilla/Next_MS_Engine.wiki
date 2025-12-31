@@ -194,18 +194,21 @@ TEXT(10,3,2,"HOLA MUNDO")
 
 Función. Imprime un texto en la capa ULA en el área de diálogos. Puede tener un máximo de 512 caracteres y lo cargamos previamente de un fichero txt que se encuentre en "data/txt". El fichero debe llamarse simplemente con el número indicado en num_txt (Ejemplo: 2.txt)
 
-Para crear los ficheros txt, se incluye un programa en la carpeta "_utils/Text editor_" llamado _**Dialog_Editor.exe**_ (y su versión en _Python_ dentro de la carpeta "_utils/src_"). 
-
-![DIalog Editor aplicación](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/dialog_editor.png)
-
-Este programa está pensado para escribir los textos teniendo visualmente el mismo ancho de la ventana de textos del motor. Además, el programa te indica cuantos caracteres has usado y añadirá interna y automáticamente los símbolos que definen saltos de línea (%) y el final del texto (*). De forma que tu solo tendrás que preocuparte por escribir el texto.
-
 Parámetro:
 - **num_txt** es el número del fichero que queremos que se imprima.
 
 ```
 DIALOG(2)
 ```
+![Dialog Editor aplicación](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/dialog_english.png)
+
+Para crear los ficheros txt, se incluye un programa en la carpeta "_utils/Text editor_" llamado _**Dialog_Editor.exe**_ (y su versión en _Python_ dentro de la carpeta "_utils/src_"). 
+
+![Dialog Editor aplicación](https://raw.githubusercontent.com/greenwebsevilla/Next_MS_Engine/refs/heads/main/utils/resources/dialog_editor.png)
+
+Este programa está pensado para escribir los textos teniendo visualmente el mismo ancho de la ventana de textos del motor. Además, el programa te indica cuantos caracteres has usado y añadirá interna y automáticamente los símbolos que definen saltos de línea (%) y el final del texto (*). De forma que tu solo tendrás que preocuparte por escribir el texto.
+
+
 
 * **MUSIC**
 
