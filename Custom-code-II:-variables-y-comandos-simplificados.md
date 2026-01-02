@@ -423,6 +423,10 @@ Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia
 
 Variable. Usa esta variable para tus propias cosas. Cada enemigo tiene su propia variable.
 
+* **RESET_ENEMY_VARS**
+
+Función. Resetea (pone a 0) todas las variables ENEMY_VARx de los enemigos.
+
 ***
 
 ## Otras variables
