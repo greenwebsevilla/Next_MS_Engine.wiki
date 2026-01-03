@@ -98,6 +98,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 
 * **EXTRA_LIFE_SCORE**: define cuantos puntos se necesitan obtener para ganar una vida extra (si usas el marcador de puntos, si no, no tiene efecto).
 * **SPIKES_KILL_VERTICAL_ONLY** Si está activo, los tiles dañinos (pinchos) solo dañan si caemos encima o los golpeamos desde abajo. Si chocamos horizontalmente con ellos se comportarían como un bloque sólido y no dejarían pasar.
+* **FULL_CHARSET**: si se activa, se podrán usar las letras minúsculas del charset contenido en _**font.png**_ (dentro de la carpeta "__Graficos_". **Para cambiar la fuente** solamente hay que editar ese png y ejecutar luego el script _**Font_To_Bin.bat**_ que encontraremos en esa misma carpeta.
 
 ***
 
