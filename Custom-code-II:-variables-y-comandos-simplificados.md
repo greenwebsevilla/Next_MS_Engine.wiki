@@ -64,11 +64,11 @@ Comando. Reinicia el nivel actual, cargando de nuevo tanto el mapa como los enem
 
 * **PLAYER_X**
 
-Variable. Guarda el valor de la coordenada X del player en píxeles.
+Variable. Guarda el valor de la coordenada X del player en píxeles (punto superior-izquierdo del sprite).
 
 * **PLAYER_Y**
 
-Variable. Guarda el valor de la coordenada Y del player en píxeles.
+Variable. Guarda el valor de la coordenada Y del player en píxeles (punto superior-izquierdo del sprite).
 
 * **PLAYER_VX**
 
@@ -305,6 +305,15 @@ Variable. Contiene el tipo de enemigo.
 * **ENEMY_STATUS**
 
 Variable. Contiene el estado del enemigo.
+
+
+* **ENEMY_X**
+
+Variable. Contiene el valor de la coordenada X del enemigo (punto superior-izquierdo del sprite).
+
+* **ENEMY_Y**
+
+Variable. Contiene el valor de la coordenada Y del enemigo (punto superior-izquierdo del sprite).
 
 * **ENEMY_VX**
 
