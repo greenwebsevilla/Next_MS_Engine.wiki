@@ -292,6 +292,28 @@ Comando. Detiene el contador de tiempo.
 
 Comando. Pone el contador de tiempo a su estado inicial, que hemos definido previamente en la macro _TIMER_INITIAL_ dentro de _config.bas_
 
+* **PUT_SPRITE**
+
+Función. Pinta un sprite en pantalla con la imagen del banco que le indiquemos y en las coordenadas definidas en los parámetros. Ver el ejemplo de uso.
+
+Parámetros:
+
+- **Banco**: número de banco de memoria donde se encuentran las imágenes.
+- **ID del sprite**: es el identificador del sprite que queremos usar. Para el primer sprite usaremos en 0, para el segundo el 1, etc.
+- **Nº de imagen**: es el número de la imagen que usaremos de las que hay en el banco de memoria elegido.
+- **X**: Coordenada X donde situaremos el sprite (0-319). El origen de coordenadas es el de la propia pantalla, no del mapa. Si lo situamos fuera del área de juego no se verá. El área de juego va desde las coordenadas X=32 hasta X=287
+- **Y**: Coordenada Y donde situaremos el sprite (0-255). El origen de coordenadas es el de la propia pantalla, no del mapa. Si lo situamos fuera del área de juego no se verá. El área de juego va desde las coordenadas Y=32 (más la altura del hud) hasta Y=223
+- **FLIP**: Indica si queremos que el sprite aparezca espejado en horizontal (H_FLIP), vertical (V_FLIP) o ambos (H_FLIP+VFLIP).
+
+```
+PUT_SPRITE (32, 0, 10, 100, 110, H_FLIP+VFLIP)
+
+'Pone un sprite (ID = 0) en las coordenadas 100,110, con la imagen número 10 que hay en el banco 32. Además espeja esa imagen en ambos ejes.
+
+```
+
+* ATENCIÓN: Esta función utiliza los últimos sprites de los 128 disponibles, numerándolos del 127 hacia atrás. Y se les asigna una imagen de las 64 disponibles en la memoria para Sprites comenzando también por la última, es decir de la 63 hacia atrás. Esto sucede para no pisar los sprites utilizados por defecto por el motor. 
+
 ***
 
 ## Enemigos (y objetos)
