@@ -322,6 +322,15 @@ Esta llamada a _LoadSDBank _la podemos poner en after_load.bas para que se cargu
 > * NOTA: La función **PUT_SPRITE **utiliza los últimos sprites de los 128 disponibles, numerándolos del 127 hacia atrás. Y se les asigna una imagen de las 64 disponibles en la memoria para Sprites comenzando también por la última, es decir de la 63 hacia atrás. Esto sucede para no pisar los sprites utilizados por defecto por el motor. 
 
 
+* **DELETE_SPRITE**
+
+Función. Borra un sprite anteriormente puesto con PUT_SPRITE. Se indica el ID del sprite.
+
+```
+DELETE_SPRITE(0)
+'Borra el sprite 0
+```
+
 ***
 
 ## Enemigos (y objetos)
