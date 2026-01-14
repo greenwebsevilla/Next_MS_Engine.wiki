@@ -308,7 +308,8 @@ Parámetros:
 ```
 PUT_SPRITE (32, 0, 10, 100, 110, H_FLIP+VFLIP)
 
-'Pone un sprite (ID = 0) en las coordenadas 100,110, con la imagen número 10 que hay en el banco 32. Además espeja esa imagen en ambos ejes.
+'Pone un sprite (ID = 0) en las coordenadas 100,110, con la imagen número 10 que hay en el banco 32.
+'Además espeja la imagen en ambos ejes.
 
 ```
 Para subir un spriteset nuevo a un banco, se usa la función de _Nextlib_ _**LoadSDBank **_de la siguiente manera:
