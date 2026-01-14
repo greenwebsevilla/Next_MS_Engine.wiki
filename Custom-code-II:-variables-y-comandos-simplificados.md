@@ -311,8 +311,15 @@ PUT_SPRITE (32, 0, 10, 100, 110, H_FLIP+VFLIP)
 'Pone un sprite (ID = 0) en las coordenadas 100,110, con la imagen número 10 que hay en el banco 32. Además espeja esa imagen en ambos ejes.
 
 ```
+Para subir un spriteset nuevo a un banco, se usa la función de _Nextlib_ _**LoadSDBank **_de la siguiente manera:
+```
+LoadSDBank ("spr/my_sprites.spr",0,0,0,60) 'Cargaremos el fichero de sprites "my_sprites.spr" en el banco 60.
 
-* ATENCIÓN: Esta función utiliza los últimos sprites de los 128 disponibles, numerándolos del 127 hacia atrás. Y se les asigna una imagen de las 64 disponibles en la memoria para Sprites comenzando también por la última, es decir de la 63 hacia atrás. Esto sucede para no pisar los sprites utilizados por defecto por el motor. 
+```
+Esta llamada a _LoadSDBank _la podemos poner en after_load.bas para que se cargue una sola vez al arrancar el juego.
+
+> * NOTA: La función **PUT_SPRITE **utiliza los últimos sprites de los 128 disponibles, numerándolos del 127 hacia atrás. Y se les asigna una imagen de las 64 disponibles en la memoria para Sprites comenzando también por la última, es decir de la 63 hacia atrás. Esto sucede para no pisar los sprites utilizados por defecto por el motor. 
+
 
 ***
 
