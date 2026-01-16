@@ -18,7 +18,7 @@ Comando. Reduce el área visible de la capa ULA al primer tercio de pantalla (8 
 
 * **FULL_ULA**
 
-Comando. Muestra la capa ULA completa. Durante el juego los dos tercios finales se usan para almacenar los datos del mapeado y enemigos. 
+Comando. Muestra la capa ULA completa. Durante el juego los dos tercios finales se usan para almacenar datos del nivel actual. 
 
 * **HIDE_SPRITES**
 
@@ -522,3 +522,7 @@ IF LEVEL_NUM = 2
     FIRST_TILANIM = 120
 END IF
 ```
+
+* **SCROLL_X**
+
+Variable. Contiene el valor actual del scroll en el eje X. Su rango es desde -32 al ancho total del mapa actual menos el ancho del área de juego.
