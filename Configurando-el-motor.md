@@ -117,7 +117,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **PLAYER_CAN_FIRE**: activa o desactiva el disparo del jugador.
 * **BULLET_SPRITE**: define el numero del sprite que usarán las balas del jugador.
 * **MAX_BULLETS**: define el número de balas que puede haber a la vez en pantalla. No se recomienda aumentarlas mucho.
-* **STOP_WHEN_FIRE**: activa o desactiva una parada (no puede caminar por el suelo) cuando el jugador dispara.
+* **STOP_WHEN_FIRE**: activa o desactiva una parada (no puede caminar por el suelo) cuando el jugador dispara. Esta parada durará lo mismo que se indique en RATE_OF_FIRE. Es útil para meter una animación especial para la acción de disparar.
 * **RATE_OF_FIRE**: define el número mínimo de frames que deben transcurrir entre dos disparos.
 
 -- **Movimiento vertical**
