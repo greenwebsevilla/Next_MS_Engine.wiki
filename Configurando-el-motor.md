@@ -117,6 +117,8 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **PLAYER_CAN_FIRE**: activa o desactiva el disparo del jugador.
 * **BULLET_SPRITE**: define el numero del sprite que usarán las balas del jugador.
 * **MAX_BULLETS**: define el número de balas que puede haber a la vez en pantalla. No se recomienda aumentarlas mucho.
+* **STOP_WHEN_FIRE**: activa o desactiva una parada (no puede caminar por el suelo) cuando el jugador dispara.
+* **RATE_OF_FIRE**: define el número mínimo de frames que deben transcurrir entre dos disparos.
 
 -- **Movimiento vertical**
 
@@ -170,6 +172,7 @@ Esta sección viene directa del motor MK1. Un saludo Nathan!
 * **DEFAULT_ENEM_FPS**: cada cuantos frames cambias de fotograma las animaciones de los enemigos. 
 * **RESPAWN_ENEMIES**: si está activa, los enemigos se regeneran si la cámara sale y vuelve al punto donde murió el enemigo.
 * **ENEMY_DEATH_BOUNCE**: si se activa, los enemigos dan un pequeño salto al morir.
+* **ENEMY_DYING_TIME**: número de frames que durará el estado "muriendo" del enemigo. Por si quieres hacer una animación más o menos larga.
 * **WALLS_STOP_ENEMIES**: si se activa, las paredes detendrán a los enemigos que tengan definido ese comportamiento.
 * **ENABLE_PLATFORMS**: si se activa, los enemigos tipo 49 serán plataformas móviles.
 * **ENABLE_OBJECTS**: si se activa, los enemigos tipo 50 serán objetos recolectables.
