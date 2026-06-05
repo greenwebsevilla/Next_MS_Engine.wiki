@@ -1,6 +1,6 @@
 Por defecto, los sprites se pintan sobre la capa de fondo (tiles). Pero igual queremos hacer que ciertas partes del escenario tapen a los sprites, o que éstos pasen "por detrás" de esos tiles. 
 
-Esto en Next se puede hacer gracias a la prioridad de pintado de los colores de la paleta de fondo. Cada color de esta paleta tiene un byte extra que determina si se debe pintar sobre los sprites, o detrás de ellos. Independientemente de lo que hayas puesto en el registro xx, que es el que determina el orden predeterminado de pintado de las capas.
+Esto en Next se puede hacer gracias a la prioridad de pintado de los colores de la paleta de fondo. Cada color de esta paleta tiene un byte extra que determina si se debe pintar sobre los sprites, o detrás de ellos. Independientemente de lo que hayas puesto en el registro 0x15, que es el que determina el orden predeterminado de pintado de las capas.
 
 PASOS A SEGUIR:
 
